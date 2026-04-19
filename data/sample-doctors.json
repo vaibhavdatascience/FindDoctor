@@ -1,0 +1,5312 @@
+{
+  "doctors": [
+    {
+      "doctorId": "DOC001",
+      "firstName": "Sarah",
+      "lastName": "Johnson",
+      "specialty": "Dermatology",
+      "specialties": [
+        "Dermatology",
+        "Cosmetic Dermatology"
+      ],
+      "clinicalTerms": "acne, eczema, psoriasis, skin cancer, melanoma, rashes",
+      "clinicalAliases": "skin doctor, dermatologist, skin specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "officeLocationName": "Cleveland Clinic - Main Campus",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44106",
+      "phone": "(216) 444-5555",
+      "offersOnlineScheduling": true,
+      "latitude": 41.5031,
+      "longitude": -81.6956
+    },
+    {
+      "doctorId": "DOC002",
+      "firstName": "Michael",
+      "lastName": "Chen",
+      "specialty": "Cardiology",
+      "specialties": [
+        "Cardiology",
+        "Interventional Cardiology"
+      ],
+      "clinicalTerms": "heart disease, hypertension, atrial fibrillation, chest pain, arrhythmia",
+      "clinicalAliases": "heart doctor, cardiologist, cardiac specialist",
+      "providerType": "MD",
+      "UHProvider": "yes",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Mandarin"
+      ],
+      "officeLocationName": "University Hospitals Cleveland Medical Center",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44106",
+      "phone": "(216) 844-8000",
+      "offersOnlineScheduling": true,
+      "latitude": 41.5024,
+      "longitude": -81.6227
+    },
+    {
+      "doctorId": "DOC003",
+      "firstName": "Emily",
+      "lastName": "Rodriguez",
+      "specialty": "Family Medicine",
+      "specialties": [
+        "Family Medicine",
+        "Internal Medicine"
+      ],
+      "clinicalTerms": "preventive care, chronic disease management, general health",
+      "clinicalAliases": "family doctor, primary care physician, GP",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English",
+        "Spanish",
+        "Portuguese"
+      ],
+      "officeLocationName": "MetroHealth Medical Center",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44109",
+      "phone": "(216) 957-5000",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4519,
+      "longitude": -81.7161
+    },
+    {
+      "doctorId": "DOC004",
+      "firstName": "Robert",
+      "lastName": "Williams",
+      "specialty": "Orthopedic Surgery",
+      "specialties": [
+        "Orthopedic Surgery",
+        "Sports Medicine"
+      ],
+      "clinicalTerms": "knee pain, back pain, joint injury, fracture, arthritis",
+      "clinicalAliases": "orthopedic surgeon, bone doctor, sports medicine doctor",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Cleveland Clinic - Beachwood",
+      "city": "Beachwood",
+      "state": "OH",
+      "zip": "44122",
+      "phone": "(216) 916-1200",
+      "offersOnlineScheduling": false,
+      "latitude": 41.4549,
+      "longitude": -81.5033
+    },
+    {
+      "doctorId": "DOC005",
+      "firstName": "Lisa",
+      "lastName": "Anderson",
+      "specialty": "Obstetrics and Gynecology",
+      "specialties": [
+        "OB/GYN",
+        "Maternal-Fetal Medicine"
+      ],
+      "clinicalTerms": "pregnancy, obstetrics, gynecology, women's health, prenatal care",
+      "clinicalAliases": "OB/GYN, women's health doctor, obstetrician, gynecologist",
+      "providerType": "MD",
+      "UHProvider": "yes",
+      "gender": "Female",
+      "languages": [
+        "English",
+        "French"
+      ],
+      "officeLocationName": "University Hospitals Cleveland Medical Center - Women's Health",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44106",
+      "phone": "(216) 844-8000",
+      "offersOnlineScheduling": true,
+      "latitude": 41.5025,
+      "longitude": -81.6227
+    },
+    {
+      "doctorId": "DOC006",
+      "firstName": "David",
+      "lastName": "Thompson",
+      "specialty": "Neurology",
+      "specialties": [
+        "Neurology",
+        "Sleep Medicine"
+      ],
+      "clinicalTerms": "headache, migraine, stroke, seizure, Parkinson's, sleep disorder",
+      "clinicalAliases": "neurologist, brain specialist, nerve doctor",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "German"
+      ],
+      "officeLocationName": "Cleveland Clinic - Neurology",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44106",
+      "phone": "(216) 444-6061",
+      "offersOnlineScheduling": true,
+      "latitude": 41.5031,
+      "longitude": -81.6956
+    },
+    {
+      "doctorId": "DOC007",
+      "firstName": "Jennifer",
+      "lastName": "Martinez",
+      "specialty": "Dermatology",
+      "specialties": [
+        "Dermatology"
+      ],
+      "clinicalTerms": "skin conditions, acne treatment, warts, birthmarks",
+      "clinicalAliases": "skin doctor, dermatologist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "officeLocationName": "Cleveland Clinic - Parma",
+      "city": "Parma",
+      "state": "OH",
+      "zip": "44129",
+      "phone": "(440) 746-8200",
+      "offersOnlineScheduling": false,
+      "latitude": 41.4563,
+      "longitude": -81.7272
+    },
+    {
+      "doctorId": "DOC008",
+      "firstName": "James",
+      "lastName": "Brown",
+      "specialty": "Gastroenterology",
+      "specialties": [
+        "Gastroenterology",
+        "Hepatology"
+      ],
+      "clinicalTerms": "stomach pain, digestive issues, GERD, liver disease, colon cancer screening",
+      "clinicalAliases": "gastroenterologist, GI doctor, stomach specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "MetroHealth Medical Center - Gastroenterology",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44109",
+      "phone": "(216) 957-5000",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4519,
+      "longitude": -81.7161
+    },
+    {
+      "doctorId": "DOC009",
+      "firstName": "Patricia",
+      "lastName": "Lee",
+      "specialty": "Oncology",
+      "specialties": [
+        "Oncology",
+        "Medical Oncology"
+      ],
+      "clinicalTerms": "cancer treatment, chemotherapy, tumor, leukemia, lymphoma",
+      "clinicalAliases": "oncologist, cancer doctor, cancer specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English",
+        "Korean"
+      ],
+      "officeLocationName": "Cleveland Clinic - Taussig Cancer Institute",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44195",
+      "phone": "(216) 444-5000",
+      "offersOnlineScheduling": true,
+      "latitude": 41.5054,
+      "longitude": -81.6102
+    },
+    {
+      "doctorId": "DOC010",
+      "firstName": "Richard",
+      "lastName": "Jackson",
+      "specialty": "Pulmonology",
+      "specialties": [
+        "Pulmonology",
+        "Critical Care"
+      ],
+      "clinicalTerms": "asthma, COPD, pneumonia, lung cancer, breathing problems",
+      "clinicalAliases": "pulmonologist, lung doctor, respiratory specialist",
+      "providerType": "MD",
+      "UHProvider": "yes",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "University Hospitals - Respiratory Services",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44106",
+      "phone": "(216) 844-8000",
+      "offersOnlineScheduling": false,
+      "latitude": 41.5024,
+      "longitude": -81.6227
+    },
+    {
+      "doctorId": "DOC011",
+      "firstName": "David",
+      "lastName": "Perry",
+      "specialty": "Cardiology",
+      "specialties": [
+        "Cardiology",
+        "Interventional Cardiology"
+      ],
+      "clinicalTerms": "heart disease, hypertension, atrial fibrillation, chest pain, arrhythmia, heart failure, coronary artery disease",
+      "clinicalAliases": "heart doctor, cardiologist, cardiac specialist, heart specialist",
+      "providerType": "DO",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "MetroHealth Medical Center",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44109",
+      "phone": "(216) 804-7912",
+      "offersOnlineScheduling": false,
+      "latitude": 41.4724,
+      "longitude": -81.7049
+    },
+    {
+      "doctorId": "DOC012",
+      "firstName": "Gary",
+      "lastName": "Young",
+      "specialty": "Dermatology",
+      "specialties": [
+        "Dermatology",
+        "Cosmetic Dermatology"
+      ],
+      "clinicalTerms": "acne, eczema, psoriasis, skin cancer, melanoma, rashes, skin infections, moles",
+      "clinicalAliases": "skin doctor, dermatologist, skin specialist, acne doctor",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Bengali"
+      ],
+      "officeLocationName": "Strongsville Medical Center",
+      "city": "Strongsville",
+      "state": "OH",
+      "zip": "44136",
+      "phone": "(216) 977-3615",
+      "offersOnlineScheduling": true,
+      "latitude": 41.3155,
+      "longitude": -81.8351
+    },
+    {
+      "doctorId": "DOC013",
+      "firstName": "Raymond",
+      "lastName": "Lopez",
+      "specialty": "Family Medicine",
+      "specialties": [
+        "Family Medicine",
+        "Primary Care"
+      ],
+      "clinicalTerms": "annual physicals, preventive care, chronic disease management, flu, diabetes, hypertension",
+      "clinicalAliases": "family doctor, primary care physician, general practitioner, PCP",
+      "providerType": "DO",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Tagalog"
+      ],
+      "officeLocationName": "Cleveland Clinic Fairview Hospital",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44126",
+      "phone": "(419) 470-1711",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4572,
+      "longitude": -81.8245
+    },
+    {
+      "doctorId": "DOC014",
+      "firstName": "Kenneth",
+      "lastName": "Nakamura",
+      "specialty": "Orthopedics",
+      "specialties": [
+        "Orthopedics",
+        "Sports Medicine"
+      ],
+      "clinicalTerms": "joint pain, fractures, arthritis, knee replacement, hip replacement, back pain, sports injuries",
+      "clinicalAliases": "bone doctor, orthopedic surgeon, joint specialist, sports doctor",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Lake Health TriPoint Medical Center",
+      "city": "Concord Township",
+      "state": "OH",
+      "zip": "44077",
+      "phone": "(440) 921-2139",
+      "offersOnlineScheduling": false,
+      "latitude": 41.6776,
+      "longitude": -81.2389
+    },
+    {
+      "doctorId": "DOC015",
+      "firstName": "Teresa",
+      "lastName": "Anderson",
+      "specialty": "Obstetrics and Gynecology",
+      "specialties": [
+        "Obstetrics and Gynecology",
+        "Maternal Fetal Medicine"
+      ],
+      "clinicalTerms": "pregnancy, prenatal care, menopause, pelvic pain, fertility, cervical cancer, contraception",
+      "clinicalAliases": "OB/GYN, women's doctor, gynecologist, obstetrician",
+      "providerType": "PA",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Cleveland Clinic Hillcrest Hospital",
+      "city": "Mayfield Heights",
+      "state": "OH",
+      "zip": "44124",
+      "phone": "(330) 563-4432",
+      "offersOnlineScheduling": true,
+      "latitude": 41.5221,
+      "longitude": -81.4591
+    },
+    {
+      "doctorId": "DOC016",
+      "firstName": "Ronald",
+      "lastName": "Howard",
+      "specialty": "Neurology",
+      "specialties": [
+        "Neurology",
+        "Neurophysiology"
+      ],
+      "clinicalTerms": "migraines, stroke, epilepsy, Parkinson's disease, multiple sclerosis, memory loss, headaches",
+      "clinicalAliases": "brain doctor, neurologist, nerve specialist, headache specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Vietnamese"
+      ],
+      "officeLocationName": "Cleveland Clinic Marymount Hospital",
+      "city": "Garfield Heights",
+      "state": "OH",
+      "zip": "44125",
+      "phone": "(216) 434-1525",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4123,
+      "longitude": -81.6094
+    },
+    {
+      "doctorId": "DOC017",
+      "firstName": "Frances",
+      "lastName": "Rodriguez",
+      "specialty": "Oncology",
+      "specialties": [
+        "Oncology",
+        "Hematology Oncology"
+      ],
+      "clinicalTerms": "cancer, chemotherapy, tumor, lymphoma, leukemia, breast cancer, lung cancer, colon cancer",
+      "clinicalAliases": "cancer doctor, oncologist, cancer specialist, tumor specialist",
+      "providerType": "DO",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English",
+        "Italian"
+      ],
+      "officeLocationName": "Cleveland Clinic Fairview Hospital",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44126",
+      "phone": "(234) 346-5339",
+      "offersOnlineScheduling": false,
+      "latitude": 41.4567,
+      "longitude": -81.8222
+    },
+    {
+      "doctorId": "DOC018",
+      "firstName": "Brandon",
+      "lastName": "Butler",
+      "specialty": "Pediatrics",
+      "specialties": [
+        "Pediatrics",
+        "Adolescent Medicine"
+      ],
+      "clinicalTerms": "child health, vaccines, growth, developmental milestones, ear infections, childhood asthma",
+      "clinicalAliases": "kids doctor, pediatrician, child doctor, children's physician",
+      "providerType": "DO",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Arabic"
+      ],
+      "officeLocationName": "Broadview Heights Family Medicine",
+      "city": "Broadview Heights",
+      "state": "OH",
+      "zip": "44147",
+      "phone": "(216) 973-1771",
+      "offersOnlineScheduling": true,
+      "latitude": 41.3189,
+      "longitude": -81.6776
+    },
+    {
+      "doctorId": "DOC019",
+      "firstName": "Laura",
+      "lastName": "Patterson",
+      "specialty": "Pulmonology",
+      "specialties": [
+        "Pulmonology",
+        "Critical Care Medicine"
+      ],
+      "clinicalTerms": "asthma, COPD, pneumonia, breathing problems, lung disease, sleep apnea, bronchitis",
+      "clinicalAliases": "lung doctor, pulmonologist, breathing specialist, respiratory doctor",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Medina Hospital",
+      "city": "Medina",
+      "state": "OH",
+      "zip": "44256",
+      "phone": "(419) 211-2876",
+      "offersOnlineScheduling": true,
+      "latitude": 41.1425,
+      "longitude": -81.8652
+    },
+    {
+      "doctorId": "DOC020",
+      "firstName": "Frank",
+      "lastName": "Henderson",
+      "specialty": "Gastroenterology",
+      "specialties": [
+        "Gastroenterology",
+        "Hepatology"
+      ],
+      "clinicalTerms": "Crohn's disease, IBS, acid reflux, GERD, colonoscopy, colon cancer, ulcer, liver disease",
+      "clinicalAliases": "GI doctor, gastroenterologist, stomach doctor, digestive specialist, gut doctor",
+      "providerType": "PA",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Korean"
+      ],
+      "officeLocationName": "Summa Health Barberton Campus",
+      "city": "Barberton",
+      "state": "OH",
+      "zip": "44203",
+      "phone": "(440) 719-2743",
+      "offersOnlineScheduling": true,
+      "latitude": 41.0087,
+      "longitude": -81.6058
+    },
+    {
+      "doctorId": "DOC021",
+      "firstName": "Derek",
+      "lastName": "Gray",
+      "specialty": "Endocrinology",
+      "specialties": [
+        "Endocrinology",
+        "Diabetes Management"
+      ],
+      "clinicalTerms": "diabetes, thyroid disease, hypothyroidism, hyperthyroidism, obesity, hormonal disorders, adrenal disease",
+      "clinicalAliases": "diabetes doctor, endocrinologist, thyroid specialist, hormone doctor",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Cleveland Clinic - Main Campus",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44195",
+      "phone": "(216) 813-6310",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4996,
+      "longitude": -81.693
+    },
+    {
+      "doctorId": "DOC022",
+      "firstName": "Carl",
+      "lastName": "Wang",
+      "specialty": "Rheumatology",
+      "specialties": [
+        "Rheumatology",
+        "Immunology"
+      ],
+      "clinicalTerms": "rheumatoid arthritis, lupus, gout, fibromyalgia, joint inflammation, autoimmune disease",
+      "clinicalAliases": "arthritis doctor, rheumatologist, joint specialist, autoimmune specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Italian"
+      ],
+      "officeLocationName": "St. Vincent Charity Medical Center",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44115",
+      "phone": "(216) 978-9727",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4904,
+      "longitude": -81.661
+    },
+    {
+      "doctorId": "DOC023",
+      "firstName": "Jasmine",
+      "lastName": "Okafor",
+      "specialty": "Ophthalmology",
+      "specialties": [
+        "Ophthalmology",
+        "Retina Surgery"
+      ],
+      "clinicalTerms": "glaucoma, cataracts, macular degeneration, eye infections, vision loss, diabetic retinopathy",
+      "clinicalAliases": "eye doctor, ophthalmologist, eye specialist, vision specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English",
+        "Portuguese"
+      ],
+      "officeLocationName": "Willoughby Medical Group",
+      "city": "Willoughby",
+      "state": "OH",
+      "zip": "44094",
+      "phone": "(440) 930-6107",
+      "offersOnlineScheduling": true,
+      "latitude": 41.6357,
+      "longitude": -81.4104
+    },
+    {
+      "doctorId": "DOC024",
+      "firstName": "Amir",
+      "lastName": "Ahmed",
+      "specialty": "Otolaryngology",
+      "specialties": [
+        "Otolaryngology",
+        "Head and Neck Surgery"
+      ],
+      "clinicalTerms": "ear infections, hearing loss, sinusitis, tonsillitis, sleep apnea, nasal polyps, vertigo",
+      "clinicalAliases": "ENT doctor, ear nose throat, otolaryngologist, sinus specialist",
+      "providerType": "DO",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Romanian"
+      ],
+      "officeLocationName": "Independence Family Health",
+      "city": "Independence",
+      "state": "OH",
+      "zip": "44131",
+      "phone": "(419) 425-1117",
+      "offersOnlineScheduling": false,
+      "latitude": 41.384,
+      "longitude": -81.6393
+    },
+    {
+      "doctorId": "DOC025",
+      "firstName": "Stephen",
+      "lastName": "Rodriguez",
+      "specialty": "Urology",
+      "specialties": [
+        "Urology",
+        "Urologic Oncology"
+      ],
+      "clinicalTerms": "kidney stones, prostate cancer, bladder infections, UTI, incontinence, erectile dysfunction",
+      "clinicalAliases": "urologist, kidney stone doctor, prostate doctor, bladder specialist",
+      "providerType": "MD",
+      "UHProvider": "yes",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Italian"
+      ],
+      "officeLocationName": "UH Elyria Medical Center",
+      "city": "Elyria",
+      "state": "OH",
+      "zip": "44035",
+      "phone": "(440) 940-8744",
+      "offersOnlineScheduling": false,
+      "latitude": 41.372,
+      "longitude": -82.1117
+    },
+    {
+      "doctorId": "DOC026",
+      "firstName": "Tiffany",
+      "lastName": "Lewis",
+      "specialty": "Psychiatry",
+      "specialties": [
+        "Psychiatry",
+        "Addiction Medicine"
+      ],
+      "clinicalTerms": "depression, anxiety, bipolar disorder, schizophrenia, PTSD, ADHD, addiction, mental health",
+      "clinicalAliases": "mental health doctor, psychiatrist, mood disorder specialist, behavioral health",
+      "providerType": "NP",
+      "UHProvider": "yes",
+      "gender": "Female",
+      "languages": [
+        "English",
+        "Mandarin"
+      ],
+      "officeLocationName": "UH Portage Medical Center",
+      "city": "Ravenna",
+      "state": "OH",
+      "zip": "44266",
+      "phone": "(216) 262-7596",
+      "offersOnlineScheduling": true,
+      "latitude": 41.1533,
+      "longitude": -81.2436
+    },
+    {
+      "doctorId": "DOC027",
+      "firstName": "Larry",
+      "lastName": "Lewis",
+      "specialty": "Internal Medicine",
+      "specialties": [
+        "Internal Medicine",
+        "Hospitalist Medicine"
+      ],
+      "clinicalTerms": "adult medicine, chronic illness management, preventive care, hypertension, diabetes, infections",
+      "clinicalAliases": "internist, adult doctor, general internal medicine, hospital medicine",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Russian"
+      ],
+      "officeLocationName": "Cleveland Clinic - Main Campus",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44195",
+      "phone": "(216) 653-2604",
+      "offersOnlineScheduling": false,
+      "latitude": 41.5035,
+      "longitude": -81.6992
+    },
+    {
+      "doctorId": "DOC028",
+      "firstName": "James",
+      "lastName": "Taylor",
+      "specialty": "Nephrology",
+      "specialties": [
+        "Nephrology",
+        "Transplant Nephrology"
+      ],
+      "clinicalTerms": "kidney disease, chronic kidney disease, dialysis, kidney failure, hypertension, electrolyte disorders",
+      "clinicalAliases": "kidney doctor, nephrologist, dialysis specialist, kidney specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Cleveland Clinic Marymount Hospital",
+      "city": "Garfield Heights",
+      "state": "OH",
+      "zip": "44125",
+      "phone": "(440) 588-1035",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4124,
+      "longitude": -81.6083
+    },
+    {
+      "doctorId": "DOC029",
+      "firstName": "Kenji",
+      "lastName": "Baker",
+      "specialty": "Hematology",
+      "specialties": [
+        "Hematology",
+        "Blood Disorders"
+      ],
+      "clinicalTerms": "anemia, blood clots, sickle cell disease, hemophilia, lymphoma, leukemia, thrombosis",
+      "clinicalAliases": "blood doctor, hematologist, blood specialist, clotting disorder specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Medina Hospital",
+      "city": "Medina",
+      "state": "OH",
+      "zip": "44256",
+      "phone": "(440) 503-4566",
+      "offersOnlineScheduling": true,
+      "latitude": 41.1435,
+      "longitude": -81.8617
+    },
+    {
+      "doctorId": "DOC030",
+      "firstName": "Daniel",
+      "lastName": "Butler",
+      "specialty": "Infectious Disease",
+      "specialties": [
+        "Infectious Disease",
+        "Travel Medicine"
+      ],
+      "clinicalTerms": "HIV/AIDS, tuberculosis, hepatitis, sepsis, COVID-19, Lyme disease, tropical diseases, immunocompromised",
+      "clinicalAliases": "infection specialist, infectious disease doctor, ID doctor, HIV specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Summa Health System - Akron City Hospital",
+      "city": "Akron",
+      "state": "OH",
+      "zip": "44304",
+      "phone": "(216) 720-2312",
+      "offersOnlineScheduling": true,
+      "latitude": 41.0743,
+      "longitude": -81.5265
+    },
+    {
+      "doctorId": "DOC031",
+      "firstName": "Matthew",
+      "lastName": "Ross",
+      "specialty": "Allergy and Immunology",
+      "specialties": [
+        "Allergy and Immunology",
+        "Pediatric Allergy"
+      ],
+      "clinicalTerms": "food allergies, asthma, hay fever, hives, anaphylaxis, eczema, immune deficiency",
+      "clinicalAliases": "allergy doctor, allergist, immunologist, allergy specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Somali",
+        "Cantonese"
+      ],
+      "officeLocationName": "Cleveland Clinic Marymount Hospital",
+      "city": "Garfield Heights",
+      "state": "OH",
+      "zip": "44125",
+      "phone": "(234) 873-9565",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4147,
+      "longitude": -81.6038
+    },
+    {
+      "doctorId": "DOC032",
+      "firstName": "Jacob",
+      "lastName": "Sanders",
+      "specialty": "Physical Medicine and Rehabilitation",
+      "specialties": [
+        "Physical Medicine and Rehabilitation",
+        "Pain Management"
+      ],
+      "clinicalTerms": "chronic pain, back pain, stroke rehabilitation, spinal cord injury, sports injuries, nerve pain",
+      "clinicalAliases": "PM&R doctor, rehabilitation doctor, pain management specialist, physiatrist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Summa Health System - Akron City Hospital",
+      "city": "Akron",
+      "state": "OH",
+      "zip": "44304",
+      "phone": "(216) 209-8508",
+      "offersOnlineScheduling": true,
+      "latitude": 41.0761,
+      "longitude": -81.5283
+    },
+    {
+      "doctorId": "DOC033",
+      "firstName": "Steven",
+      "lastName": "Martinez",
+      "specialty": "Geriatrics",
+      "specialties": [
+        "Geriatrics",
+        "Palliative Care"
+      ],
+      "clinicalTerms": "aging, dementia, Alzheimer's disease, fall prevention, polypharmacy, elder care, memory care",
+      "clinicalAliases": "senior doctor, geriatrician, elderly care doctor, memory care specialist",
+      "providerType": "DO",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Twinsburg Internal Medicine",
+      "city": "Twinsburg",
+      "state": "OH",
+      "zip": "44087",
+      "phone": "(330) 491-3584",
+      "offersOnlineScheduling": true,
+      "latitude": 41.3094,
+      "longitude": -81.4441
+    },
+    {
+      "doctorId": "DOC034",
+      "firstName": "Patrick",
+      "lastName": "James",
+      "specialty": "Plastic Surgery",
+      "specialties": [
+        "Plastic Surgery",
+        "Reconstructive Surgery"
+      ],
+      "clinicalTerms": "breast reconstruction, burn treatment, wound care, cosmetic surgery, hand surgery, cleft palate",
+      "clinicalAliases": "plastic surgeon, reconstructive surgeon, cosmetic surgeon, hand surgeon",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Independence Family Health",
+      "city": "Independence",
+      "state": "OH",
+      "zip": "44131",
+      "phone": "(440) 470-2891",
+      "offersOnlineScheduling": true,
+      "latitude": 41.3796,
+      "longitude": -81.6336
+    },
+    {
+      "doctorId": "DOC035",
+      "firstName": "Brian",
+      "lastName": "Scott",
+      "specialty": "Vascular Surgery",
+      "specialties": [
+        "Vascular Surgery",
+        "Endovascular Surgery"
+      ],
+      "clinicalTerms": "varicose veins, peripheral artery disease, aortic aneurysm, carotid artery, blood vessel disease",
+      "clinicalAliases": "vascular surgeon, blood vessel doctor, artery surgeon, peripheral vascular specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "MetroHealth Brecksville Health Center",
+      "city": "Brecksville",
+      "state": "OH",
+      "zip": "44141",
+      "phone": "(419) 700-5114",
+      "offersOnlineScheduling": true,
+      "latitude": 41.3178,
+      "longitude": -81.6246
+    },
+    {
+      "doctorId": "DOC036",
+      "firstName": "Donald",
+      "lastName": "Price",
+      "specialty": "General Surgery",
+      "specialties": [
+        "General Surgery",
+        "Minimally Invasive Surgery"
+      ],
+      "clinicalTerms": "appendectomy, hernia, gallbladder removal, colon surgery, laparoscopic surgery, weight loss surgery",
+      "clinicalAliases": "general surgeon, surgeon, hernia doctor, gallbladder surgeon",
+      "providerType": "DO",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Medina Hospital",
+      "city": "Medina",
+      "state": "OH",
+      "zip": "44256",
+      "phone": "(330) 365-8239",
+      "offersOnlineScheduling": true,
+      "latitude": 41.1448,
+      "longitude": -81.8686
+    },
+    {
+      "doctorId": "DOC037",
+      "firstName": "Leila",
+      "lastName": "Smith",
+      "specialty": "Emergency Medicine",
+      "specialties": [
+        "Emergency Medicine",
+        "Trauma Surgery"
+      ],
+      "clinicalTerms": "trauma, acute illness, chest pain, shortness of breath, poisoning, fractures, lacerations",
+      "clinicalAliases": "ER doctor, emergency physician, trauma doctor, urgent care physician",
+      "providerType": "MD",
+      "UHProvider": "yes",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "UH Rainbow Babies & Children's Hospital",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44106",
+      "phone": "(419) 765-3426",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4989,
+      "longitude": -81.6169
+    },
+    {
+      "doctorId": "DOC038",
+      "firstName": "Dennis",
+      "lastName": "Evans",
+      "specialty": "Sports Medicine",
+      "specialties": [
+        "Sports Medicine",
+        "Orthopedics"
+      ],
+      "clinicalTerms": "ACL tear, rotator cuff, concussion, overuse injuries, muscle strains, athletic performance",
+      "clinicalAliases": "sports doctor, sports medicine specialist, athletic injury doctor, team physician",
+      "providerType": "MD",
+      "UHProvider": "yes",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "UH Elyria Medical Center",
+      "city": "Elyria",
+      "state": "OH",
+      "zip": "44035",
+      "phone": "(419) 616-3532",
+      "offersOnlineScheduling": true,
+      "latitude": 41.3724,
+      "longitude": -82.1103
+    },
+    {
+      "doctorId": "DOC039",
+      "firstName": "Laura",
+      "lastName": "Jordan",
+      "specialty": "Palliative Care",
+      "specialties": [
+        "Palliative Care",
+        "Hospice Medicine"
+      ],
+      "clinicalTerms": "pain management, end of life care, symptom relief, terminal illness, comfort care",
+      "clinicalAliases": "palliative care doctor, hospice physician, comfort care specialist, end of life doctor",
+      "providerType": "DO",
+      "UHProvider": "yes",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "UH St. John Medical Center",
+      "city": "Westlake",
+      "state": "OH",
+      "zip": "44145",
+      "phone": "(440) 473-3608",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4586,
+      "longitude": -81.9227
+    },
+    {
+      "doctorId": "DOC040",
+      "firstName": "Joe",
+      "lastName": "Zhang",
+      "specialty": "Radiology",
+      "specialties": [
+        "Radiology",
+        "Interventional Radiology"
+      ],
+      "clinicalTerms": "imaging, MRI, CT scan, X-ray, ultrasound, biopsy, tumor ablation, diagnostic radiology",
+      "clinicalAliases": "radiologist, imaging specialist, X-ray doctor, interventional radiologist",
+      "providerType": "PA",
+      "UHProvider": "yes",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Russian"
+      ],
+      "officeLocationName": "UH Elyria Medical Center",
+      "city": "Elyria",
+      "state": "OH",
+      "zip": "44035",
+      "phone": "(440) 608-6378",
+      "offersOnlineScheduling": true,
+      "latitude": 41.372,
+      "longitude": -82.1102
+    },
+    {
+      "doctorId": "DOC041",
+      "firstName": "Raymond",
+      "lastName": "Carter",
+      "specialty": "Cardiology",
+      "specialties": [
+        "Cardiology",
+        "Interventional Cardiology"
+      ],
+      "clinicalTerms": "heart disease, hypertension, atrial fibrillation, chest pain, arrhythmia, heart failure, coronary artery disease",
+      "clinicalAliases": "heart doctor, cardiologist, cardiac specialist, heart specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "officeLocationName": "Strongsville Medical Center",
+      "city": "Strongsville",
+      "state": "OH",
+      "zip": "44136",
+      "phone": "(330) 382-5349",
+      "offersOnlineScheduling": false,
+      "latitude": 41.3135,
+      "longitude": -81.8309
+    },
+    {
+      "doctorId": "DOC042",
+      "firstName": "Wei",
+      "lastName": "Carter",
+      "specialty": "Dermatology",
+      "specialties": [
+        "Dermatology",
+        "Cosmetic Dermatology"
+      ],
+      "clinicalTerms": "acne, eczema, psoriasis, skin cancer, melanoma, rashes, skin infections, moles",
+      "clinicalAliases": "skin doctor, dermatologist, skin specialist, acne doctor",
+      "providerType": "DO",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Romanian"
+      ],
+      "officeLocationName": "Summa Health System - Akron City Hospital",
+      "city": "Akron",
+      "state": "OH",
+      "zip": "44304",
+      "phone": "(216) 925-8144",
+      "offersOnlineScheduling": false,
+      "latitude": 41.0781,
+      "longitude": -81.5225
+    },
+    {
+      "doctorId": "DOC043",
+      "firstName": "Ryan",
+      "lastName": "Evans",
+      "specialty": "Family Medicine",
+      "specialties": [
+        "Family Medicine",
+        "Primary Care"
+      ],
+      "clinicalTerms": "annual physicals, preventive care, chronic disease management, flu, diabetes, hypertension",
+      "clinicalAliases": "family doctor, primary care physician, general practitioner, PCP",
+      "providerType": "DO",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Medina Hospital",
+      "city": "Medina",
+      "state": "OH",
+      "zip": "44256",
+      "phone": "(216) 937-5920",
+      "offersOnlineScheduling": true,
+      "latitude": 41.1372,
+      "longitude": -81.8624
+    },
+    {
+      "doctorId": "DOC044",
+      "firstName": "Beverly",
+      "lastName": "Edwards",
+      "specialty": "Orthopedics",
+      "specialties": [
+        "Orthopedics",
+        "Sports Medicine"
+      ],
+      "clinicalTerms": "joint pain, fractures, arthritis, knee replacement, hip replacement, back pain, sports injuries",
+      "clinicalAliases": "bone doctor, orthopedic surgeon, joint specialist, sports doctor",
+      "providerType": "NP",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "MetroHealth Brecksville Health Center",
+      "city": "Brecksville",
+      "state": "OH",
+      "zip": "44141",
+      "phone": "(419) 782-5930",
+      "offersOnlineScheduling": true,
+      "latitude": 41.3173,
+      "longitude": -81.6299
+    },
+    {
+      "doctorId": "DOC045",
+      "firstName": "Patrick",
+      "lastName": "Baker",
+      "specialty": "Obstetrics and Gynecology",
+      "specialties": [
+        "Obstetrics and Gynecology",
+        "Maternal Fetal Medicine"
+      ],
+      "clinicalTerms": "pregnancy, prenatal care, menopause, pelvic pain, fertility, cervical cancer, contraception",
+      "clinicalAliases": "OB/GYN, women's doctor, gynecologist, obstetrician",
+      "providerType": "DO",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Cleveland Clinic Fairview Hospital",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44126",
+      "phone": "(440) 723-8752",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4519,
+      "longitude": -81.8221
+    },
+    {
+      "doctorId": "DOC046",
+      "firstName": "Linda",
+      "lastName": "Baker",
+      "specialty": "Neurology",
+      "specialties": [
+        "Neurology",
+        "Neurophysiology"
+      ],
+      "clinicalTerms": "migraines, stroke, epilepsy, Parkinson's disease, multiple sclerosis, memory loss, headaches",
+      "clinicalAliases": "brain doctor, neurologist, nerve specialist, headache specialist",
+      "providerType": "DO",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Strongsville Medical Center",
+      "city": "Strongsville",
+      "state": "OH",
+      "zip": "44136",
+      "phone": "(330) 430-4262",
+      "offersOnlineScheduling": false,
+      "latitude": 41.3161,
+      "longitude": -81.8345
+    },
+    {
+      "doctorId": "DOC047",
+      "firstName": "Larry",
+      "lastName": "Morgan",
+      "specialty": "Oncology",
+      "specialties": [
+        "Oncology",
+        "Hematology Oncology"
+      ],
+      "clinicalTerms": "cancer, chemotherapy, tumor, lymphoma, leukemia, breast cancer, lung cancer, colon cancer",
+      "clinicalAliases": "cancer doctor, oncologist, cancer specialist, tumor specialist",
+      "providerType": "NP",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Lyndhurst Specialty Clinic",
+      "city": "Lyndhurst",
+      "state": "OH",
+      "zip": "44124",
+      "phone": "(234) 706-7547",
+      "offersOnlineScheduling": false,
+      "latitude": 41.5272,
+      "longitude": -81.4961
+    },
+    {
+      "doctorId": "DOC048",
+      "firstName": "Paul",
+      "lastName": "Coleman",
+      "specialty": "Pediatrics",
+      "specialties": [
+        "Pediatrics",
+        "Adolescent Medicine"
+      ],
+      "clinicalTerms": "child health, vaccines, growth, developmental milestones, ear infections, childhood asthma",
+      "clinicalAliases": "kids doctor, pediatrician, child doctor, children's physician",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Medina Hospital",
+      "city": "Medina",
+      "state": "OH",
+      "zip": "44256",
+      "phone": "(216) 667-3184",
+      "offersOnlineScheduling": true,
+      "latitude": 41.1387,
+      "longitude": -81.861
+    },
+    {
+      "doctorId": "DOC049",
+      "firstName": "Peter",
+      "lastName": "Okafor",
+      "specialty": "Pulmonology",
+      "specialties": [
+        "Pulmonology",
+        "Critical Care Medicine"
+      ],
+      "clinicalTerms": "asthma, COPD, pneumonia, breathing problems, lung disease, sleep apnea, bronchitis",
+      "clinicalAliases": "lung doctor, pulmonologist, breathing specialist, respiratory doctor",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Ukrainian"
+      ],
+      "officeLocationName": "Hillcrest Family Health Center",
+      "city": "Mayfield Heights",
+      "state": "OH",
+      "zip": "44124",
+      "phone": "(440) 961-8777",
+      "offersOnlineScheduling": true,
+      "latitude": 41.5226,
+      "longitude": -81.459
+    },
+    {
+      "doctorId": "DOC050",
+      "firstName": "Ann",
+      "lastName": "Henderson",
+      "specialty": "Gastroenterology",
+      "specialties": [
+        "Gastroenterology",
+        "Hepatology"
+      ],
+      "clinicalTerms": "Crohn's disease, IBS, acid reflux, GERD, colonoscopy, colon cancer, ulcer, liver disease",
+      "clinicalAliases": "GI doctor, gastroenterologist, stomach doctor, digestive specialist, gut doctor",
+      "providerType": "PA",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English",
+        "Japanese"
+      ],
+      "officeLocationName": "Independence Family Health",
+      "city": "Independence",
+      "state": "OH",
+      "zip": "44131",
+      "phone": "(330) 527-9849",
+      "offersOnlineScheduling": false,
+      "latitude": 41.3843,
+      "longitude": -81.6394
+    },
+    {
+      "doctorId": "DOC051",
+      "firstName": "Joyce",
+      "lastName": "Parker",
+      "specialty": "Endocrinology",
+      "specialties": [
+        "Endocrinology",
+        "Diabetes Management"
+      ],
+      "clinicalTerms": "diabetes, thyroid disease, hypothyroidism, hyperthyroidism, obesity, hormonal disorders, adrenal disease",
+      "clinicalAliases": "diabetes doctor, endocrinologist, thyroid specialist, hormone doctor",
+      "providerType": "NP",
+      "UHProvider": "yes",
+      "gender": "Female",
+      "languages": [
+        "English",
+        "Bengali"
+      ],
+      "officeLocationName": "UH Bedford Medical Center",
+      "city": "Bedford",
+      "state": "OH",
+      "zip": "44146",
+      "phone": "(440) 630-7381",
+      "offersOnlineScheduling": true,
+      "latitude": 41.3947,
+      "longitude": -81.5412
+    },
+    {
+      "doctorId": "DOC052",
+      "firstName": "Robert",
+      "lastName": "Singh",
+      "specialty": "Rheumatology",
+      "specialties": [
+        "Rheumatology",
+        "Immunology"
+      ],
+      "clinicalTerms": "rheumatoid arthritis, lupus, gout, fibromyalgia, joint inflammation, autoimmune disease",
+      "clinicalAliases": "arthritis doctor, rheumatologist, joint specialist, autoimmune specialist",
+      "providerType": "DO",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Punjabi"
+      ],
+      "officeLocationName": "Parma Heights Primary Care",
+      "city": "Parma Heights",
+      "state": "OH",
+      "zip": "44130",
+      "phone": "(234) 751-9947",
+      "offersOnlineScheduling": true,
+      "latitude": 41.3839,
+      "longitude": -81.7667
+    },
+    {
+      "doctorId": "DOC053",
+      "firstName": "Aisha",
+      "lastName": "Hall",
+      "specialty": "Ophthalmology",
+      "specialties": [
+        "Ophthalmology",
+        "Retina Surgery"
+      ],
+      "clinicalTerms": "glaucoma, cataracts, macular degeneration, eye infections, vision loss, diabetic retinopathy",
+      "clinicalAliases": "eye doctor, ophthalmologist, eye specialist, vision specialist",
+      "providerType": "DO",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "MetroHealth Medical Center",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44109",
+      "phone": "(440) 678-3091",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4744,
+      "longitude": -81.706
+    },
+    {
+      "doctorId": "DOC054",
+      "firstName": "David",
+      "lastName": "Hassan",
+      "specialty": "Otolaryngology",
+      "specialties": [
+        "Otolaryngology",
+        "Head and Neck Surgery"
+      ],
+      "clinicalTerms": "ear infections, hearing loss, sinusitis, tonsillitis, sleep apnea, nasal polyps, vertigo",
+      "clinicalAliases": "ENT doctor, ear nose throat, otolaryngologist, sinus specialist",
+      "providerType": "DO",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Mercy Health - Lorain",
+      "city": "Lorain",
+      "state": "OH",
+      "zip": "44052",
+      "phone": "(234) 386-1823",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4538,
+      "longitude": -82.1808
+    },
+    {
+      "doctorId": "DOC055",
+      "firstName": "Gary",
+      "lastName": "Cook",
+      "specialty": "Urology",
+      "specialties": [
+        "Urology",
+        "Urologic Oncology"
+      ],
+      "clinicalTerms": "kidney stones, prostate cancer, bladder infections, UTI, incontinence, erectile dysfunction",
+      "clinicalAliases": "urologist, kidney stone doctor, prostate doctor, bladder specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Summa Health System - Akron City Hospital",
+      "city": "Akron",
+      "state": "OH",
+      "zip": "44304",
+      "phone": "(330) 283-8705",
+      "offersOnlineScheduling": false,
+      "latitude": 41.0771,
+      "longitude": -81.5235
+    },
+    {
+      "doctorId": "DOC056",
+      "firstName": "Christopher",
+      "lastName": "Okafor",
+      "specialty": "Psychiatry",
+      "specialties": [
+        "Psychiatry",
+        "Addiction Medicine"
+      ],
+      "clinicalTerms": "depression, anxiety, bipolar disorder, schizophrenia, PTSD, ADHD, addiction, mental health",
+      "clinicalAliases": "mental health doctor, psychiatrist, mood disorder specialist, behavioral health",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Akron Children's Hospital",
+      "city": "Akron",
+      "state": "OH",
+      "zip": "44308",
+      "phone": "(440) 220-3496",
+      "offersOnlineScheduling": false,
+      "latitude": 41.0787,
+      "longitude": -81.525
+    },
+    {
+      "doctorId": "DOC057",
+      "firstName": "Sandra",
+      "lastName": "Richardson",
+      "specialty": "Internal Medicine",
+      "specialties": [
+        "Internal Medicine",
+        "Hospitalist Medicine"
+      ],
+      "clinicalTerms": "adult medicine, chronic illness management, preventive care, hypertension, diabetes, infections",
+      "clinicalAliases": "internist, adult doctor, general internal medicine, hospital medicine",
+      "providerType": "DO",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English",
+        "Somali"
+      ],
+      "officeLocationName": "Cleveland Clinic Fairview Hospital",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44126",
+      "phone": "(216) 996-3683",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4523,
+      "longitude": -81.8253
+    },
+    {
+      "doctorId": "DOC058",
+      "firstName": "David",
+      "lastName": "Nakamura",
+      "specialty": "Nephrology",
+      "specialties": [
+        "Nephrology",
+        "Transplant Nephrology"
+      ],
+      "clinicalTerms": "kidney disease, chronic kidney disease, dialysis, kidney failure, hypertension, electrolyte disorders",
+      "clinicalAliases": "kidney doctor, nephrologist, dialysis specialist, kidney specialist",
+      "providerType": "NP",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Portuguese",
+        "Swahili"
+      ],
+      "officeLocationName": "St. Vincent Charity Medical Center",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44115",
+      "phone": "(440) 304-5941",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4938,
+      "longitude": -81.6543
+    },
+    {
+      "doctorId": "DOC059",
+      "firstName": "Kenneth",
+      "lastName": "Patterson",
+      "specialty": "Hematology",
+      "specialties": [
+        "Hematology",
+        "Blood Disorders"
+      ],
+      "clinicalTerms": "anemia, blood clots, sickle cell disease, hemophilia, lymphoma, leukemia, thrombosis",
+      "clinicalAliases": "blood doctor, hematologist, blood specialist, clotting disorder specialist",
+      "providerType": "NP",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Amharic"
+      ],
+      "officeLocationName": "Parma Heights Primary Care",
+      "city": "Parma Heights",
+      "state": "OH",
+      "zip": "44130",
+      "phone": "(330) 212-7882",
+      "offersOnlineScheduling": true,
+      "latitude": 41.3879,
+      "longitude": -81.7633
+    },
+    {
+      "doctorId": "DOC060",
+      "firstName": "Wei",
+      "lastName": "Mensah",
+      "specialty": "Infectious Disease",
+      "specialties": [
+        "Infectious Disease",
+        "Travel Medicine"
+      ],
+      "clinicalTerms": "HIV/AIDS, tuberculosis, hepatitis, sepsis, COVID-19, Lyme disease, tropical diseases, immunocompromised",
+      "clinicalAliases": "infection specialist, infectious disease doctor, ID doctor, HIV specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Polish"
+      ],
+      "officeLocationName": "Aultman Hospital",
+      "city": "Canton",
+      "state": "OH",
+      "zip": "44710",
+      "phone": "(330) 830-9817",
+      "offersOnlineScheduling": true,
+      "latitude": 40.8003,
+      "longitude": -81.3751
+    },
+    {
+      "doctorId": "DOC061",
+      "firstName": "Natasha",
+      "lastName": "Graham",
+      "specialty": "Allergy and Immunology",
+      "specialties": [
+        "Allergy and Immunology",
+        "Pediatric Allergy"
+      ],
+      "clinicalTerms": "food allergies, asthma, hay fever, hives, anaphylaxis, eczema, immune deficiency",
+      "clinicalAliases": "allergy doctor, allergist, immunologist, allergy specialist",
+      "providerType": "DO",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English",
+        "Bengali"
+      ],
+      "officeLocationName": "Broadview Heights Family Medicine",
+      "city": "Broadview Heights",
+      "state": "OH",
+      "zip": "44147",
+      "phone": "(234) 783-7209",
+      "offersOnlineScheduling": true,
+      "latitude": 41.3173,
+      "longitude": -81.6749
+    },
+    {
+      "doctorId": "DOC062",
+      "firstName": "Beverly",
+      "lastName": "Clark",
+      "specialty": "Physical Medicine and Rehabilitation",
+      "specialties": [
+        "Physical Medicine and Rehabilitation",
+        "Pain Management"
+      ],
+      "clinicalTerms": "chronic pain, back pain, stroke rehabilitation, spinal cord injury, sports injuries, nerve pain",
+      "clinicalAliases": "PM&R doctor, rehabilitation doctor, pain management specialist, physiatrist",
+      "providerType": "DO",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English",
+        "Somali"
+      ],
+      "officeLocationName": "North Shore Family Practice",
+      "city": "Mentor",
+      "state": "OH",
+      "zip": "44060",
+      "phone": "(330) 769-1166",
+      "offersOnlineScheduling": true,
+      "latitude": 41.6633,
+      "longitude": -81.3366
+    },
+    {
+      "doctorId": "DOC063",
+      "firstName": "Linda",
+      "lastName": "Allen",
+      "specialty": "Geriatrics",
+      "specialties": [
+        "Geriatrics",
+        "Palliative Care"
+      ],
+      "clinicalTerms": "aging, dementia, Alzheimer's disease, fall prevention, polypharmacy, elder care, memory care",
+      "clinicalAliases": "senior doctor, geriatrician, elderly care doctor, memory care specialist",
+      "providerType": "PA",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Southwest General Health Center",
+      "city": "Middleburg Heights",
+      "state": "OH",
+      "zip": "44130",
+      "phone": "(216) 295-5820",
+      "offersOnlineScheduling": false,
+      "latitude": 41.3625,
+      "longitude": -81.8092
+    },
+    {
+      "doctorId": "DOC064",
+      "firstName": "Gloria",
+      "lastName": "Foster",
+      "specialty": "Plastic Surgery",
+      "specialties": [
+        "Plastic Surgery",
+        "Reconstructive Surgery"
+      ],
+      "clinicalTerms": "breast reconstruction, burn treatment, wound care, cosmetic surgery, hand surgery, cleft palate",
+      "clinicalAliases": "plastic surgeon, reconstructive surgeon, cosmetic surgeon, hand surgeon",
+      "providerType": "DO",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English",
+        "Ukrainian"
+      ],
+      "officeLocationName": "Broadview Heights Family Medicine",
+      "city": "Broadview Heights",
+      "state": "OH",
+      "zip": "44147",
+      "phone": "(234) 477-6023",
+      "offersOnlineScheduling": true,
+      "latitude": 41.3183,
+      "longitude": -81.6779
+    },
+    {
+      "doctorId": "DOC065",
+      "firstName": "Jeffrey",
+      "lastName": "Ramirez",
+      "specialty": "Vascular Surgery",
+      "specialties": [
+        "Vascular Surgery",
+        "Endovascular Surgery"
+      ],
+      "clinicalTerms": "varicose veins, peripheral artery disease, aortic aneurysm, carotid artery, blood vessel disease",
+      "clinicalAliases": "vascular surgeon, blood vessel doctor, artery surgeon, peripheral vascular specialist",
+      "providerType": "MD",
+      "UHProvider": "yes",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Italian"
+      ],
+      "officeLocationName": "UH Rainbow Babies & Children's Hospital",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44106",
+      "phone": "(419) 978-9595",
+      "offersOnlineScheduling": true,
+      "latitude": 41.5055,
+      "longitude": -81.6162
+    },
+    {
+      "doctorId": "DOC066",
+      "firstName": "Jeffrey",
+      "lastName": "Adams",
+      "specialty": "General Surgery",
+      "specialties": [
+        "General Surgery",
+        "Minimally Invasive Surgery"
+      ],
+      "clinicalTerms": "appendectomy, hernia, gallbladder removal, colon surgery, laparoscopic surgery, weight loss surgery",
+      "clinicalAliases": "general surgeon, surgeon, hernia doctor, gallbladder surgeon",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Mandarin"
+      ],
+      "officeLocationName": "Cleveland Clinic Hillcrest Hospital",
+      "city": "Mayfield Heights",
+      "state": "OH",
+      "zip": "44124",
+      "phone": "(419) 499-3068",
+      "offersOnlineScheduling": true,
+      "latitude": 41.517,
+      "longitude": -81.4599
+    },
+    {
+      "doctorId": "DOC067",
+      "firstName": "Dorothy",
+      "lastName": "Zhang",
+      "specialty": "Emergency Medicine",
+      "specialties": [
+        "Emergency Medicine",
+        "Trauma Surgery"
+      ],
+      "clinicalTerms": "trauma, acute illness, chest pain, shortness of breath, poisoning, fractures, lacerations",
+      "clinicalAliases": "ER doctor, emergency physician, trauma doctor, urgent care physician",
+      "providerType": "PA",
+      "UHProvider": "yes",
+      "gender": "Female",
+      "languages": [
+        "English",
+        "Mandarin"
+      ],
+      "officeLocationName": "University Hospitals Cleveland Medical Center",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44106",
+      "phone": "(234) 316-2070",
+      "offersOnlineScheduling": true,
+      "latitude": 41.5031,
+      "longitude": -81.623
+    },
+    {
+      "doctorId": "DOC068",
+      "firstName": "Christopher",
+      "lastName": "Lopez",
+      "specialty": "Sports Medicine",
+      "specialties": [
+        "Sports Medicine",
+        "Orthopedics"
+      ],
+      "clinicalTerms": "ACL tear, rotator cuff, concussion, overuse injuries, muscle strains, athletic performance",
+      "clinicalAliases": "sports doctor, sports medicine specialist, athletic injury doctor, team physician",
+      "providerType": "DO",
+      "UHProvider": "yes",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "UH Bedford Medical Center",
+      "city": "Bedford",
+      "state": "OH",
+      "zip": "44146",
+      "phone": "(234) 820-4697",
+      "offersOnlineScheduling": true,
+      "latitude": 41.3957,
+      "longitude": -81.5323
+    },
+    {
+      "doctorId": "DOC069",
+      "firstName": "Samantha",
+      "lastName": "Hassan",
+      "specialty": "Palliative Care",
+      "specialties": [
+        "Palliative Care",
+        "Hospice Medicine"
+      ],
+      "clinicalTerms": "pain management, end of life care, symptom relief, terminal illness, comfort care",
+      "clinicalAliases": "palliative care doctor, hospice physician, comfort care specialist, end of life doctor",
+      "providerType": "NP",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English",
+        "Somali",
+        "Hindi"
+      ],
+      "officeLocationName": "Hillcrest Family Health Center",
+      "city": "Mayfield Heights",
+      "state": "OH",
+      "zip": "44124",
+      "phone": "(440) 840-4457",
+      "offersOnlineScheduling": true,
+      "latitude": 41.5195,
+      "longitude": -81.4603
+    },
+    {
+      "doctorId": "DOC070",
+      "firstName": "Edward",
+      "lastName": "Allen",
+      "specialty": "Radiology",
+      "specialties": [
+        "Radiology",
+        "Interventional Radiology"
+      ],
+      "clinicalTerms": "imaging, MRI, CT scan, X-ray, ultrasound, biopsy, tumor ablation, diagnostic radiology",
+      "clinicalAliases": "radiologist, imaging specialist, X-ray doctor, interventional radiologist",
+      "providerType": "NP",
+      "UHProvider": "yes",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "UH St. John Medical Center",
+      "city": "Westlake",
+      "state": "OH",
+      "zip": "44145",
+      "phone": "(330) 233-4792",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4553,
+      "longitude": -81.9213
+    },
+    {
+      "doctorId": "DOC071",
+      "firstName": "Kenji",
+      "lastName": "Martinez",
+      "specialty": "Cardiology",
+      "specialties": [
+        "Cardiology",
+        "Interventional Cardiology"
+      ],
+      "clinicalTerms": "heart disease, hypertension, atrial fibrillation, chest pain, arrhythmia, heart failure, coronary artery disease",
+      "clinicalAliases": "heart doctor, cardiologist, cardiac specialist, heart specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Cleveland Clinic Hillcrest Hospital",
+      "city": "Mayfield Heights",
+      "state": "OH",
+      "zip": "44124",
+      "phone": "(234) 317-9922",
+      "offersOnlineScheduling": false,
+      "latitude": 41.5226,
+      "longitude": -81.455
+    },
+    {
+      "doctorId": "DOC072",
+      "firstName": "Frances",
+      "lastName": "Graham",
+      "specialty": "Dermatology",
+      "specialties": [
+        "Dermatology",
+        "Cosmetic Dermatology"
+      ],
+      "clinicalTerms": "acne, eczema, psoriasis, skin cancer, melanoma, rashes, skin infections, moles",
+      "clinicalAliases": "skin doctor, dermatologist, skin specialist, acne doctor",
+      "providerType": "MD",
+      "UHProvider": "yes",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "UH Bedford Medical Center",
+      "city": "Bedford",
+      "state": "OH",
+      "zip": "44146",
+      "phone": "(330) 649-3037",
+      "offersOnlineScheduling": true,
+      "latitude": 41.3883,
+      "longitude": -81.5401
+    },
+    {
+      "doctorId": "DOC073",
+      "firstName": "Juan",
+      "lastName": "Yamamoto",
+      "specialty": "Family Medicine",
+      "specialties": [
+        "Family Medicine",
+        "Primary Care"
+      ],
+      "clinicalTerms": "annual physicals, preventive care, chronic disease management, flu, diabetes, hypertension",
+      "clinicalAliases": "family doctor, primary care physician, general practitioner, PCP",
+      "providerType": "DO",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "MetroHealth Medical Center",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44109",
+      "phone": "(330) 818-5102",
+      "offersOnlineScheduling": false,
+      "latitude": 41.475,
+      "longitude": -81.7014
+    },
+    {
+      "doctorId": "DOC074",
+      "firstName": "Lisa",
+      "lastName": "Fisher",
+      "specialty": "Orthopedics",
+      "specialties": [
+        "Orthopedics",
+        "Sports Medicine"
+      ],
+      "clinicalTerms": "joint pain, fractures, arthritis, knee replacement, hip replacement, back pain, sports injuries",
+      "clinicalAliases": "bone doctor, orthopedic surgeon, joint specialist, sports doctor",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "MetroHealth Medical Center",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44109",
+      "phone": "(330) 385-8141",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4758,
+      "longitude": -81.6987
+    },
+    {
+      "doctorId": "DOC075",
+      "firstName": "Barbara",
+      "lastName": "Morgan",
+      "specialty": "Obstetrics and Gynecology",
+      "specialties": [
+        "Obstetrics and Gynecology",
+        "Maternal Fetal Medicine"
+      ],
+      "clinicalTerms": "pregnancy, prenatal care, menopause, pelvic pain, fertility, cervical cancer, contraception",
+      "clinicalAliases": "OB/GYN, women's doctor, gynecologist, obstetrician",
+      "providerType": "DO",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Akron Children's Hospital",
+      "city": "Akron",
+      "state": "OH",
+      "zip": "44308",
+      "phone": "(234) 495-7561",
+      "offersOnlineScheduling": true,
+      "latitude": 41.0806,
+      "longitude": -81.5225
+    },
+    {
+      "doctorId": "DOC076",
+      "firstName": "William",
+      "lastName": "Cook",
+      "specialty": "Neurology",
+      "specialties": [
+        "Neurology",
+        "Neurophysiology"
+      ],
+      "clinicalTerms": "migraines, stroke, epilepsy, Parkinson's disease, multiple sclerosis, memory loss, headaches",
+      "clinicalAliases": "brain doctor, neurologist, nerve specialist, headache specialist",
+      "providerType": "NP",
+      "UHProvider": "yes",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "UH Parma Medical Center",
+      "city": "Parma",
+      "state": "OH",
+      "zip": "44129",
+      "phone": "(216) 873-9889",
+      "offersOnlineScheduling": true,
+      "latitude": 41.3826,
+      "longitude": -81.7247
+    },
+    {
+      "doctorId": "DOC077",
+      "firstName": "Jeffrey",
+      "lastName": "Gomez",
+      "specialty": "Oncology",
+      "specialties": [
+        "Oncology",
+        "Hematology Oncology"
+      ],
+      "clinicalTerms": "cancer, chemotherapy, tumor, lymphoma, leukemia, breast cancer, lung cancer, colon cancer",
+      "clinicalAliases": "cancer doctor, oncologist, cancer specialist, tumor specialist",
+      "providerType": "PA",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Aultman Hospital",
+      "city": "Canton",
+      "state": "OH",
+      "zip": "44710",
+      "phone": "(419) 334-5719",
+      "offersOnlineScheduling": true,
+      "latitude": 40.8001,
+      "longitude": -81.3784
+    },
+    {
+      "doctorId": "DOC078",
+      "firstName": "Ashley",
+      "lastName": "Brown",
+      "specialty": "Pediatrics",
+      "specialties": [
+        "Pediatrics",
+        "Adolescent Medicine"
+      ],
+      "clinicalTerms": "child health, vaccines, growth, developmental milestones, ear infections, childhood asthma",
+      "clinicalAliases": "kids doctor, pediatrician, child doctor, children's physician",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Berea Medical Associates",
+      "city": "Berea",
+      "state": "OH",
+      "zip": "44017",
+      "phone": "(216) 430-2858",
+      "offersOnlineScheduling": true,
+      "latitude": 41.3689,
+      "longitude": -81.8536
+    },
+    {
+      "doctorId": "DOC079",
+      "firstName": "Brian",
+      "lastName": "Reed",
+      "specialty": "Pulmonology",
+      "specialties": [
+        "Pulmonology",
+        "Critical Care Medicine"
+      ],
+      "clinicalTerms": "asthma, COPD, pneumonia, breathing problems, lung disease, sleep apnea, bronchitis",
+      "clinicalAliases": "lung doctor, pulmonologist, breathing specialist, respiratory doctor",
+      "providerType": "PA",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "MetroHealth Brecksville Health Center",
+      "city": "Brecksville",
+      "state": "OH",
+      "zip": "44141",
+      "phone": "(419) 348-7284",
+      "offersOnlineScheduling": false,
+      "latitude": 41.3169,
+      "longitude": -81.6291
+    },
+    {
+      "doctorId": "DOC080",
+      "firstName": "Marcus",
+      "lastName": "Butler",
+      "specialty": "Gastroenterology",
+      "specialties": [
+        "Gastroenterology",
+        "Hepatology"
+      ],
+      "clinicalTerms": "Crohn's disease, IBS, acid reflux, GERD, colonoscopy, colon cancer, ulcer, liver disease",
+      "clinicalAliases": "GI doctor, gastroenterologist, stomach doctor, digestive specialist, gut doctor",
+      "providerType": "NP",
+      "UHProvider": "yes",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Polish"
+      ],
+      "officeLocationName": "UH Seidman Cancer Center",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44106",
+      "phone": "(216) 489-5891",
+      "offersOnlineScheduling": true,
+      "latitude": 41.506,
+      "longitude": -81.6249
+    },
+    {
+      "doctorId": "DOC081",
+      "firstName": "Hiroshi",
+      "lastName": "Chen",
+      "specialty": "Endocrinology",
+      "specialties": [
+        "Endocrinology",
+        "Diabetes Management"
+      ],
+      "clinicalTerms": "diabetes, thyroid disease, hypothyroidism, hyperthyroidism, obesity, hormonal disorders, adrenal disease",
+      "clinicalAliases": "diabetes doctor, endocrinologist, thyroid specialist, hormone doctor",
+      "providerType": "DO",
+      "UHProvider": "yes",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "UH Bedford Medical Center",
+      "city": "Bedford",
+      "state": "OH",
+      "zip": "44146",
+      "phone": "(234) 529-4090",
+      "offersOnlineScheduling": true,
+      "latitude": 41.3921,
+      "longitude": -81.537
+    },
+    {
+      "doctorId": "DOC082",
+      "firstName": "Carol",
+      "lastName": "Young",
+      "specialty": "Rheumatology",
+      "specialties": [
+        "Rheumatology",
+        "Immunology"
+      ],
+      "clinicalTerms": "rheumatoid arthritis, lupus, gout, fibromyalgia, joint inflammation, autoimmune disease",
+      "clinicalAliases": "arthritis doctor, rheumatologist, joint specialist, autoimmune specialist",
+      "providerType": "NP",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English",
+        "Swahili"
+      ],
+      "officeLocationName": "Southwest General Health Center",
+      "city": "Middleburg Heights",
+      "state": "OH",
+      "zip": "44130",
+      "phone": "(440) 707-1606",
+      "offersOnlineScheduling": false,
+      "latitude": 41.358,
+      "longitude": -81.8094
+    },
+    {
+      "doctorId": "DOC083",
+      "firstName": "Harold",
+      "lastName": "Zhang",
+      "specialty": "Ophthalmology",
+      "specialties": [
+        "Ophthalmology",
+        "Retina Surgery"
+      ],
+      "clinicalTerms": "glaucoma, cataracts, macular degeneration, eye infections, vision loss, diabetic retinopathy",
+      "clinicalAliases": "eye doctor, ophthalmologist, eye specialist, vision specialist",
+      "providerType": "MD",
+      "UHProvider": "yes",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Arabic"
+      ],
+      "officeLocationName": "UH Portage Medical Center",
+      "city": "Ravenna",
+      "state": "OH",
+      "zip": "44266",
+      "phone": "(234) 870-3529",
+      "offersOnlineScheduling": false,
+      "latitude": 41.161,
+      "longitude": -81.2435
+    },
+    {
+      "doctorId": "DOC084",
+      "firstName": "Henry",
+      "lastName": "Reyes",
+      "specialty": "Otolaryngology",
+      "specialties": [
+        "Otolaryngology",
+        "Head and Neck Surgery"
+      ],
+      "clinicalTerms": "ear infections, hearing loss, sinusitis, tonsillitis, sleep apnea, nasal polyps, vertigo",
+      "clinicalAliases": "ENT doctor, ear nose throat, otolaryngologist, sinus specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Vietnamese"
+      ],
+      "officeLocationName": "Mercy Health - Lorain",
+      "city": "Lorain",
+      "state": "OH",
+      "zip": "44052",
+      "phone": "(234) 754-1588",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4544,
+      "longitude": -82.1789
+    },
+    {
+      "doctorId": "DOC085",
+      "firstName": "Alice",
+      "lastName": "Young",
+      "specialty": "Urology",
+      "specialties": [
+        "Urology",
+        "Urologic Oncology"
+      ],
+      "clinicalTerms": "kidney stones, prostate cancer, bladder infections, UTI, incontinence, erectile dysfunction",
+      "clinicalAliases": "urologist, kidney stone doctor, prostate doctor, bladder specialist",
+      "providerType": "DO",
+      "UHProvider": "yes",
+      "gender": "Female",
+      "languages": [
+        "English",
+        "Japanese"
+      ],
+      "officeLocationName": "UH Parma Medical Center",
+      "city": "Parma",
+      "state": "OH",
+      "zip": "44129",
+      "phone": "(216) 532-1919",
+      "offersOnlineScheduling": true,
+      "latitude": 41.3838,
+      "longitude": -81.7269
+    },
+    {
+      "doctorId": "DOC086",
+      "firstName": "Wei",
+      "lastName": "White",
+      "specialty": "Psychiatry",
+      "specialties": [
+        "Psychiatry",
+        "Addiction Medicine"
+      ],
+      "clinicalTerms": "depression, anxiety, bipolar disorder, schizophrenia, PTSD, ADHD, addiction, mental health",
+      "clinicalAliases": "mental health doctor, psychiatrist, mood disorder specialist, behavioral health",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Cantonese"
+      ],
+      "officeLocationName": "Cleveland Clinic Marymount Hospital",
+      "city": "Garfield Heights",
+      "state": "OH",
+      "zip": "44125",
+      "phone": "(234) 834-4945",
+      "offersOnlineScheduling": true,
+      "latitude": 41.416,
+      "longitude": -81.6075
+    },
+    {
+      "doctorId": "DOC087",
+      "firstName": "Kevin",
+      "lastName": "Young",
+      "specialty": "Internal Medicine",
+      "specialties": [
+        "Internal Medicine",
+        "Hospitalist Medicine"
+      ],
+      "clinicalTerms": "adult medicine, chronic illness management, preventive care, hypertension, diabetes, infections",
+      "clinicalAliases": "internist, adult doctor, general internal medicine, hospital medicine",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Solon Medical Group",
+      "city": "Solon",
+      "state": "OH",
+      "zip": "44139",
+      "phone": "(330) 893-9955",
+      "offersOnlineScheduling": false,
+      "latitude": 41.3912,
+      "longitude": -81.4419
+    },
+    {
+      "doctorId": "DOC088",
+      "firstName": "Helen",
+      "lastName": "Brooks",
+      "specialty": "Nephrology",
+      "specialties": [
+        "Nephrology",
+        "Transplant Nephrology"
+      ],
+      "clinicalTerms": "kidney disease, chronic kidney disease, dialysis, kidney failure, hypertension, electrolyte disorders",
+      "clinicalAliases": "kidney doctor, nephrologist, dialysis specialist, kidney specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "St. Vincent Charity Medical Center",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44115",
+      "phone": "(234) 694-2747",
+      "offersOnlineScheduling": false,
+      "latitude": 41.4944,
+      "longitude": -81.6592
+    },
+    {
+      "doctorId": "DOC089",
+      "firstName": "Jerry",
+      "lastName": "Wood",
+      "specialty": "Hematology",
+      "specialties": [
+        "Hematology",
+        "Blood Disorders"
+      ],
+      "clinicalTerms": "anemia, blood clots, sickle cell disease, hemophilia, lymphoma, leukemia, thrombosis",
+      "clinicalAliases": "blood doctor, hematologist, blood specialist, clotting disorder specialist",
+      "providerType": "NP",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Romanian"
+      ],
+      "officeLocationName": "MetroHealth Brecksville Health Center",
+      "city": "Brecksville",
+      "state": "OH",
+      "zip": "44141",
+      "phone": "(216) 820-9138",
+      "offersOnlineScheduling": true,
+      "latitude": 41.3217,
+      "longitude": -81.6288
+    },
+    {
+      "doctorId": "DOC090",
+      "firstName": "Stephen",
+      "lastName": "Gray",
+      "specialty": "Infectious Disease",
+      "specialties": [
+        "Infectious Disease",
+        "Travel Medicine"
+      ],
+      "clinicalTerms": "HIV/AIDS, tuberculosis, hepatitis, sepsis, COVID-19, Lyme disease, tropical diseases, immunocompromised",
+      "clinicalAliases": "infection specialist, infectious disease doctor, ID doctor, HIV specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Akron Children's Hospital",
+      "city": "Akron",
+      "state": "OH",
+      "zip": "44308",
+      "phone": "(440) 843-2591",
+      "offersOnlineScheduling": true,
+      "latitude": 41.0787,
+      "longitude": -81.5238
+    },
+    {
+      "doctorId": "DOC091",
+      "firstName": "Dennis",
+      "lastName": "Simmons",
+      "specialty": "Allergy and Immunology",
+      "specialties": [
+        "Allergy and Immunology",
+        "Pediatric Allergy"
+      ],
+      "clinicalTerms": "food allergies, asthma, hay fever, hives, anaphylaxis, eczema, immune deficiency",
+      "clinicalAliases": "allergy doctor, allergist, immunologist, allergy specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Japanese"
+      ],
+      "officeLocationName": "Hillcrest Family Health Center",
+      "city": "Mayfield Heights",
+      "state": "OH",
+      "zip": "44124",
+      "phone": "(234) 379-4289",
+      "offersOnlineScheduling": false,
+      "latitude": 41.5168,
+      "longitude": -81.4626
+    },
+    {
+      "doctorId": "DOC092",
+      "firstName": "Carl",
+      "lastName": "Kelly",
+      "specialty": "Physical Medicine and Rehabilitation",
+      "specialties": [
+        "Physical Medicine and Rehabilitation",
+        "Pain Management"
+      ],
+      "clinicalTerms": "chronic pain, back pain, stroke rehabilitation, spinal cord injury, sports injuries, nerve pain",
+      "clinicalAliases": "PM&R doctor, rehabilitation doctor, pain management specialist, physiatrist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Strongsville Medical Center",
+      "city": "Strongsville",
+      "state": "OH",
+      "zip": "44136",
+      "phone": "(330) 964-6549",
+      "offersOnlineScheduling": true,
+      "latitude": 41.3186,
+      "longitude": -81.8324
+    },
+    {
+      "doctorId": "DOC093",
+      "firstName": "Nancy",
+      "lastName": "White",
+      "specialty": "Geriatrics",
+      "specialties": [
+        "Geriatrics",
+        "Palliative Care"
+      ],
+      "clinicalTerms": "aging, dementia, Alzheimer's disease, fall prevention, polypharmacy, elder care, memory care",
+      "clinicalAliases": "senior doctor, geriatrician, elderly care doctor, memory care specialist",
+      "providerType": "NP",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Cleveland Clinic Hillcrest Hospital",
+      "city": "Mayfield Heights",
+      "state": "OH",
+      "zip": "44124",
+      "phone": "(330) 292-7464",
+      "offersOnlineScheduling": false,
+      "latitude": 41.522,
+      "longitude": -81.4557
+    },
+    {
+      "doctorId": "DOC094",
+      "firstName": "Kenneth",
+      "lastName": "Cook",
+      "specialty": "Plastic Surgery",
+      "specialties": [
+        "Plastic Surgery",
+        "Reconstructive Surgery"
+      ],
+      "clinicalTerms": "breast reconstruction, burn treatment, wound care, cosmetic surgery, hand surgery, cleft palate",
+      "clinicalAliases": "plastic surgeon, reconstructive surgeon, cosmetic surgeon, hand surgeon",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Amharic"
+      ],
+      "officeLocationName": "Aultman Hospital",
+      "city": "Canton",
+      "state": "OH",
+      "zip": "44710",
+      "phone": "(216) 891-4830",
+      "offersOnlineScheduling": true,
+      "latitude": 40.8006,
+      "longitude": -81.3767
+    },
+    {
+      "doctorId": "DOC095",
+      "firstName": "Walter",
+      "lastName": "Ali",
+      "specialty": "Vascular Surgery",
+      "specialties": [
+        "Vascular Surgery",
+        "Endovascular Surgery"
+      ],
+      "clinicalTerms": "varicose veins, peripheral artery disease, aortic aneurysm, carotid artery, blood vessel disease",
+      "clinicalAliases": "vascular surgeon, blood vessel doctor, artery surgeon, peripheral vascular specialist",
+      "providerType": "PA",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Lyndhurst Specialty Clinic",
+      "city": "Lyndhurst",
+      "state": "OH",
+      "zip": "44124",
+      "phone": "(234) 319-3290",
+      "offersOnlineScheduling": false,
+      "latitude": 41.5209,
+      "longitude": -81.4962
+    },
+    {
+      "doctorId": "DOC096",
+      "firstName": "Patrick",
+      "lastName": "Reed",
+      "specialty": "General Surgery",
+      "specialties": [
+        "General Surgery",
+        "Minimally Invasive Surgery"
+      ],
+      "clinicalTerms": "appendectomy, hernia, gallbladder removal, colon surgery, laparoscopic surgery, weight loss surgery",
+      "clinicalAliases": "general surgeon, surgeon, hernia doctor, gallbladder surgeon",
+      "providerType": "MD",
+      "UHProvider": "yes",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Tagalog"
+      ],
+      "officeLocationName": "UH Rainbow Babies & Children's Hospital",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44106",
+      "phone": "(419) 629-3531",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4991,
+      "longitude": -81.6168
+    },
+    {
+      "doctorId": "DOC097",
+      "firstName": "Hiroshi",
+      "lastName": "James",
+      "specialty": "Emergency Medicine",
+      "specialties": [
+        "Emergency Medicine",
+        "Trauma Surgery"
+      ],
+      "clinicalTerms": "trauma, acute illness, chest pain, shortness of breath, poisoning, fractures, lacerations",
+      "clinicalAliases": "ER doctor, emergency physician, trauma doctor, urgent care physician",
+      "providerType": "DO",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Bengali"
+      ],
+      "officeLocationName": "Southwest General Health Center",
+      "city": "Middleburg Heights",
+      "state": "OH",
+      "zip": "44130",
+      "phone": "(330) 301-7018",
+      "offersOnlineScheduling": true,
+      "latitude": 41.367,
+      "longitude": -81.814
+    },
+    {
+      "doctorId": "DOC098",
+      "firstName": "Daniel",
+      "lastName": "Collins",
+      "specialty": "Sports Medicine",
+      "specialties": [
+        "Sports Medicine",
+        "Orthopedics"
+      ],
+      "clinicalTerms": "ACL tear, rotator cuff, concussion, overuse injuries, muscle strains, athletic performance",
+      "clinicalAliases": "sports doctor, sports medicine specialist, athletic injury doctor, team physician",
+      "providerType": "PA",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Portuguese"
+      ],
+      "officeLocationName": "MetroHealth Medical Center",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44109",
+      "phone": "(419) 221-1828",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4719,
+      "longitude": -81.7051
+    },
+    {
+      "doctorId": "DOC099",
+      "firstName": "Brittany",
+      "lastName": "Simmons",
+      "specialty": "Palliative Care",
+      "specialties": [
+        "Palliative Care",
+        "Hospice Medicine"
+      ],
+      "clinicalTerms": "pain management, end of life care, symptom relief, terminal illness, comfort care",
+      "clinicalAliases": "palliative care doctor, hospice physician, comfort care specialist, end of life doctor",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English",
+        "Portuguese"
+      ],
+      "officeLocationName": "Parma Heights Primary Care",
+      "city": "Parma Heights",
+      "state": "OH",
+      "zip": "44130",
+      "phone": "(440) 536-3417",
+      "offersOnlineScheduling": true,
+      "latitude": 41.3822,
+      "longitude": -81.7585
+    },
+    {
+      "doctorId": "DOC100",
+      "firstName": "Michael",
+      "lastName": "Green",
+      "specialty": "Radiology",
+      "specialties": [
+        "Radiology",
+        "Interventional Radiology"
+      ],
+      "clinicalTerms": "imaging, MRI, CT scan, X-ray, ultrasound, biopsy, tumor ablation, diagnostic radiology",
+      "clinicalAliases": "radiologist, imaging specialist, X-ray doctor, interventional radiologist",
+      "providerType": "MD",
+      "UHProvider": "yes",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "officeLocationName": "UH Bedford Medical Center",
+      "city": "Bedford",
+      "state": "OH",
+      "zip": "44146",
+      "phone": "(330) 443-6304",
+      "offersOnlineScheduling": false,
+      "latitude": 41.3975,
+      "longitude": -81.5364
+    },
+    {
+      "doctorId": "DOC101",
+      "firstName": "Christopher",
+      "lastName": "Jackson",
+      "specialty": "Cardiology",
+      "specialties": [
+        "Cardiology",
+        "Interventional Cardiology"
+      ],
+      "clinicalTerms": "heart disease, hypertension, atrial fibrillation, chest pain, arrhythmia, heart failure, coronary artery disease",
+      "clinicalAliases": "heart doctor, cardiologist, cardiac specialist, heart specialist",
+      "providerType": "PA",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Tagalog"
+      ],
+      "officeLocationName": "Southwest General Health Center",
+      "city": "Middleburg Heights",
+      "state": "OH",
+      "zip": "44130",
+      "phone": "(216) 662-9254",
+      "offersOnlineScheduling": false,
+      "latitude": 41.3629,
+      "longitude": -81.8093
+    },
+    {
+      "doctorId": "DOC102",
+      "firstName": "John",
+      "lastName": "Gutierrez",
+      "specialty": "Dermatology",
+      "specialties": [
+        "Dermatology",
+        "Cosmetic Dermatology"
+      ],
+      "clinicalTerms": "acne, eczema, psoriasis, skin cancer, melanoma, rashes, skin infections, moles",
+      "clinicalAliases": "skin doctor, dermatologist, skin specialist, acne doctor",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Italian"
+      ],
+      "officeLocationName": "Independence Family Health",
+      "city": "Independence",
+      "state": "OH",
+      "zip": "44131",
+      "phone": "(234) 902-2768",
+      "offersOnlineScheduling": true,
+      "latitude": 41.3825,
+      "longitude": -81.6354
+    },
+    {
+      "doctorId": "DOC103",
+      "firstName": "Nancy",
+      "lastName": "Ahmed",
+      "specialty": "Family Medicine",
+      "specialties": [
+        "Family Medicine",
+        "Primary Care"
+      ],
+      "clinicalTerms": "annual physicals, preventive care, chronic disease management, flu, diabetes, hypertension",
+      "clinicalAliases": "family doctor, primary care physician, general practitioner, PCP",
+      "providerType": "MD",
+      "UHProvider": "yes",
+      "gender": "Female",
+      "languages": [
+        "English",
+        "Amharic"
+      ],
+      "officeLocationName": "UH Parma Medical Center",
+      "city": "Parma",
+      "state": "OH",
+      "zip": "44129",
+      "phone": "(330) 590-9692",
+      "offersOnlineScheduling": true,
+      "latitude": 41.3827,
+      "longitude": -81.7264
+    },
+    {
+      "doctorId": "DOC104",
+      "firstName": "Wei",
+      "lastName": "Thomas",
+      "specialty": "Orthopedics",
+      "specialties": [
+        "Orthopedics",
+        "Sports Medicine"
+      ],
+      "clinicalTerms": "joint pain, fractures, arthritis, knee replacement, hip replacement, back pain, sports injuries",
+      "clinicalAliases": "bone doctor, orthopedic surgeon, joint specialist, sports doctor",
+      "providerType": "MD",
+      "UHProvider": "yes",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "UH Rainbow Babies & Children's Hospital",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44106",
+      "phone": "(234) 433-7779",
+      "offersOnlineScheduling": true,
+      "latitude": 41.5066,
+      "longitude": -81.6192
+    },
+    {
+      "doctorId": "DOC105",
+      "firstName": "Anna",
+      "lastName": "Flores",
+      "specialty": "Obstetrics and Gynecology",
+      "specialties": [
+        "Obstetrics and Gynecology",
+        "Maternal Fetal Medicine"
+      ],
+      "clinicalTerms": "pregnancy, prenatal care, menopause, pelvic pain, fertility, cervical cancer, contraception",
+      "clinicalAliases": "OB/GYN, women's doctor, gynecologist, obstetrician",
+      "providerType": "MD",
+      "UHProvider": "yes",
+      "gender": "Female",
+      "languages": [
+        "English",
+        "Arabic"
+      ],
+      "officeLocationName": "UH Portage Medical Center",
+      "city": "Ravenna",
+      "state": "OH",
+      "zip": "44266",
+      "phone": "(234) 268-2494",
+      "offersOnlineScheduling": true,
+      "latitude": 41.1554,
+      "longitude": -81.2448
+    },
+    {
+      "doctorId": "DOC106",
+      "firstName": "Wei",
+      "lastName": "Butler",
+      "specialty": "Neurology",
+      "specialties": [
+        "Neurology",
+        "Neurophysiology"
+      ],
+      "clinicalTerms": "migraines, stroke, epilepsy, Parkinson's disease, multiple sclerosis, memory loss, headaches",
+      "clinicalAliases": "brain doctor, neurologist, nerve specialist, headache specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Aultman Hospital",
+      "city": "Canton",
+      "state": "OH",
+      "zip": "44710",
+      "phone": "(216) 620-6793",
+      "offersOnlineScheduling": true,
+      "latitude": 40.802,
+      "longitude": -81.3778
+    },
+    {
+      "doctorId": "DOC107",
+      "firstName": "Jessica",
+      "lastName": "Amara",
+      "specialty": "Oncology",
+      "specialties": [
+        "Oncology",
+        "Hematology Oncology"
+      ],
+      "clinicalTerms": "cancer, chemotherapy, tumor, lymphoma, leukemia, breast cancer, lung cancer, colon cancer",
+      "clinicalAliases": "cancer doctor, oncologist, cancer specialist, tumor specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "MetroHealth Brecksville Health Center",
+      "city": "Brecksville",
+      "state": "OH",
+      "zip": "44141",
+      "phone": "(234) 429-2773",
+      "offersOnlineScheduling": true,
+      "latitude": 41.3178,
+      "longitude": -81.6283
+    },
+    {
+      "doctorId": "DOC108",
+      "firstName": "Roger",
+      "lastName": "Moore",
+      "specialty": "Pediatrics",
+      "specialties": [
+        "Pediatrics",
+        "Adolescent Medicine"
+      ],
+      "clinicalTerms": "child health, vaccines, growth, developmental milestones, ear infections, childhood asthma",
+      "clinicalAliases": "kids doctor, pediatrician, child doctor, children's physician",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "MetroHealth Medical Center",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44109",
+      "phone": "(419) 891-1430",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4757,
+      "longitude": -81.6982
+    },
+    {
+      "doctorId": "DOC109",
+      "firstName": "David",
+      "lastName": "Clark",
+      "specialty": "Pulmonology",
+      "specialties": [
+        "Pulmonology",
+        "Critical Care Medicine"
+      ],
+      "clinicalTerms": "asthma, COPD, pneumonia, breathing problems, lung disease, sleep apnea, bronchitis",
+      "clinicalAliases": "lung doctor, pulmonologist, breathing specialist, respiratory doctor",
+      "providerType": "DO",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "French"
+      ],
+      "officeLocationName": "MetroHealth Medical Center",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44109",
+      "phone": "(419) 873-7566",
+      "offersOnlineScheduling": false,
+      "latitude": 41.477,
+      "longitude": -81.7032
+    },
+    {
+      "doctorId": "DOC110",
+      "firstName": "Donald",
+      "lastName": "Butler",
+      "specialty": "Gastroenterology",
+      "specialties": [
+        "Gastroenterology",
+        "Hepatology"
+      ],
+      "clinicalTerms": "Crohn's disease, IBS, acid reflux, GERD, colonoscopy, colon cancer, ulcer, liver disease",
+      "clinicalAliases": "GI doctor, gastroenterologist, stomach doctor, digestive specialist, gut doctor",
+      "providerType": "DO",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Japanese"
+      ],
+      "officeLocationName": "Independence Family Health",
+      "city": "Independence",
+      "state": "OH",
+      "zip": "44131",
+      "phone": "(419) 810-2391",
+      "offersOnlineScheduling": true,
+      "latitude": 41.3817,
+      "longitude": -81.6376
+    },
+    {
+      "doctorId": "DOC111",
+      "firstName": "Laura",
+      "lastName": "Barnes",
+      "specialty": "Endocrinology",
+      "specialties": [
+        "Endocrinology",
+        "Diabetes Management"
+      ],
+      "clinicalTerms": "diabetes, thyroid disease, hypothyroidism, hyperthyroidism, obesity, hormonal disorders, adrenal disease",
+      "clinicalAliases": "diabetes doctor, endocrinologist, thyroid specialist, hormone doctor",
+      "providerType": "PA",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Lyndhurst Specialty Clinic",
+      "city": "Lyndhurst",
+      "state": "OH",
+      "zip": "44124",
+      "phone": "(234) 624-5475",
+      "offersOnlineScheduling": false,
+      "latitude": 41.5192,
+      "longitude": -81.496
+    },
+    {
+      "doctorId": "DOC112",
+      "firstName": "Andrew",
+      "lastName": "Carter",
+      "specialty": "Rheumatology",
+      "specialties": [
+        "Rheumatology",
+        "Immunology"
+      ],
+      "clinicalTerms": "rheumatoid arthritis, lupus, gout, fibromyalgia, joint inflammation, autoimmune disease",
+      "clinicalAliases": "arthritis doctor, rheumatologist, joint specialist, autoimmune specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Medina Hospital",
+      "city": "Medina",
+      "state": "OH",
+      "zip": "44256",
+      "phone": "(216) 425-7475",
+      "offersOnlineScheduling": true,
+      "latitude": 41.1376,
+      "longitude": -81.8622
+    },
+    {
+      "doctorId": "DOC113",
+      "firstName": "Michael",
+      "lastName": "Walker",
+      "specialty": "Ophthalmology",
+      "specialties": [
+        "Ophthalmology",
+        "Retina Surgery"
+      ],
+      "clinicalTerms": "glaucoma, cataracts, macular degeneration, eye infections, vision loss, diabetic retinopathy",
+      "clinicalAliases": "eye doctor, ophthalmologist, eye specialist, vision specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Hindi",
+        "Bengali"
+      ],
+      "officeLocationName": "St. Vincent Charity Medical Center",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44115",
+      "phone": "(440) 332-7229",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4975,
+      "longitude": -81.6557
+    },
+    {
+      "doctorId": "DOC114",
+      "firstName": "Sofia",
+      "lastName": "Diaz",
+      "specialty": "Otolaryngology",
+      "specialties": [
+        "Otolaryngology",
+        "Head and Neck Surgery"
+      ],
+      "clinicalTerms": "ear infections, hearing loss, sinusitis, tonsillitis, sleep apnea, nasal polyps, vertigo",
+      "clinicalAliases": "ENT doctor, ear nose throat, otolaryngologist, sinus specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English",
+        "Bengali"
+      ],
+      "officeLocationName": "Akron Children's Hospital",
+      "city": "Akron",
+      "state": "OH",
+      "zip": "44308",
+      "phone": "(330) 789-8033",
+      "offersOnlineScheduling": true,
+      "latitude": 41.0772,
+      "longitude": -81.5171
+    },
+    {
+      "doctorId": "DOC115",
+      "firstName": "Teresa",
+      "lastName": "Moore",
+      "specialty": "Urology",
+      "specialties": [
+        "Urology",
+        "Urologic Oncology"
+      ],
+      "clinicalTerms": "kidney stones, prostate cancer, bladder infections, UTI, incontinence, erectile dysfunction",
+      "clinicalAliases": "urologist, kidney stone doctor, prostate doctor, bladder specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Mercy Health - Lorain",
+      "city": "Lorain",
+      "state": "OH",
+      "zip": "44052",
+      "phone": "(330) 290-8155",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4481,
+      "longitude": -82.1842
+    },
+    {
+      "doctorId": "DOC116",
+      "firstName": "Natasha",
+      "lastName": "Brooks",
+      "specialty": "Psychiatry",
+      "specialties": [
+        "Psychiatry",
+        "Addiction Medicine"
+      ],
+      "clinicalTerms": "depression, anxiety, bipolar disorder, schizophrenia, PTSD, ADHD, addiction, mental health",
+      "clinicalAliases": "mental health doctor, psychiatrist, mood disorder specialist, behavioral health",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Mercy Health - Lorain",
+      "city": "Lorain",
+      "state": "OH",
+      "zip": "44052",
+      "phone": "(440) 278-9363",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4531,
+      "longitude": -82.1834
+    },
+    {
+      "doctorId": "DOC117",
+      "firstName": "Marcus",
+      "lastName": "Lewis",
+      "specialty": "Internal Medicine",
+      "specialties": [
+        "Internal Medicine",
+        "Hospitalist Medicine"
+      ],
+      "clinicalTerms": "adult medicine, chronic illness management, preventive care, hypertension, diabetes, infections",
+      "clinicalAliases": "internist, adult doctor, general internal medicine, hospital medicine",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Arabic"
+      ],
+      "officeLocationName": "Akron Children's Hospital",
+      "city": "Akron",
+      "state": "OH",
+      "zip": "44308",
+      "phone": "(440) 816-3504",
+      "offersOnlineScheduling": true,
+      "latitude": 41.08,
+      "longitude": -81.5161
+    },
+    {
+      "doctorId": "DOC118",
+      "firstName": "Timothy",
+      "lastName": "Okafor",
+      "specialty": "Nephrology",
+      "specialties": [
+        "Nephrology",
+        "Transplant Nephrology"
+      ],
+      "clinicalTerms": "kidney disease, chronic kidney disease, dialysis, kidney failure, hypertension, electrolyte disorders",
+      "clinicalAliases": "kidney doctor, nephrologist, dialysis specialist, kidney specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Romanian"
+      ],
+      "officeLocationName": "North Shore Family Practice",
+      "city": "Mentor",
+      "state": "OH",
+      "zip": "44060",
+      "phone": "(419) 530-6179",
+      "offersOnlineScheduling": false,
+      "latitude": 41.6658,
+      "longitude": -81.339
+    },
+    {
+      "doctorId": "DOC119",
+      "firstName": "Vikram",
+      "lastName": "Murphy",
+      "specialty": "Hematology",
+      "specialties": [
+        "Hematology",
+        "Blood Disorders"
+      ],
+      "clinicalTerms": "anemia, blood clots, sickle cell disease, hemophilia, lymphoma, leukemia, thrombosis",
+      "clinicalAliases": "blood doctor, hematologist, blood specialist, clotting disorder specialist",
+      "providerType": "DO",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "St. Vincent Charity Medical Center",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44115",
+      "phone": "(234) 238-1932",
+      "offersOnlineScheduling": true,
+      "latitude": 41.496,
+      "longitude": -81.6575
+    },
+    {
+      "doctorId": "DOC120",
+      "firstName": "Anthony",
+      "lastName": "Myers",
+      "specialty": "Infectious Disease",
+      "specialties": [
+        "Infectious Disease",
+        "Travel Medicine"
+      ],
+      "clinicalTerms": "HIV/AIDS, tuberculosis, hepatitis, sepsis, COVID-19, Lyme disease, tropical diseases, immunocompromised",
+      "clinicalAliases": "infection specialist, infectious disease doctor, ID doctor, HIV specialist",
+      "providerType": "PA",
+      "UHProvider": "yes",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "UH Parma Medical Center",
+      "city": "Parma",
+      "state": "OH",
+      "zip": "44129",
+      "phone": "(216) 660-4084",
+      "offersOnlineScheduling": true,
+      "latitude": 41.3857,
+      "longitude": -81.7228
+    },
+    {
+      "doctorId": "DOC121",
+      "firstName": "Sofia",
+      "lastName": "Lopez",
+      "specialty": "Allergy and Immunology",
+      "specialties": [
+        "Allergy and Immunology",
+        "Pediatric Allergy"
+      ],
+      "clinicalTerms": "food allergies, asthma, hay fever, hives, anaphylaxis, eczema, immune deficiency",
+      "clinicalAliases": "allergy doctor, allergist, immunologist, allergy specialist",
+      "providerType": "DO",
+      "UHProvider": "yes",
+      "gender": "Female",
+      "languages": [
+        "English",
+        "Amharic"
+      ],
+      "officeLocationName": "UH Geauga Medical Center",
+      "city": "Chardon",
+      "state": "OH",
+      "zip": "44024",
+      "phone": "(440) 240-5059",
+      "offersOnlineScheduling": true,
+      "latitude": 41.5784,
+      "longitude": -81.2001
+    },
+    {
+      "doctorId": "DOC122",
+      "firstName": "Zoe",
+      "lastName": "Gomez",
+      "specialty": "Physical Medicine and Rehabilitation",
+      "specialties": [
+        "Physical Medicine and Rehabilitation",
+        "Pain Management"
+      ],
+      "clinicalTerms": "chronic pain, back pain, stroke rehabilitation, spinal cord injury, sports injuries, nerve pain",
+      "clinicalAliases": "PM&R doctor, rehabilitation doctor, pain management specialist, physiatrist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English",
+        "Vietnamese"
+      ],
+      "officeLocationName": "Lyndhurst Specialty Clinic",
+      "city": "Lyndhurst",
+      "state": "OH",
+      "zip": "44124",
+      "phone": "(216) 846-6482",
+      "offersOnlineScheduling": false,
+      "latitude": 41.5203,
+      "longitude": -81.4931
+    },
+    {
+      "doctorId": "DOC123",
+      "firstName": "Alan",
+      "lastName": "Baker",
+      "specialty": "Geriatrics",
+      "specialties": [
+        "Geriatrics",
+        "Palliative Care"
+      ],
+      "clinicalTerms": "aging, dementia, Alzheimer's disease, fall prevention, polypharmacy, elder care, memory care",
+      "clinicalAliases": "senior doctor, geriatrician, elderly care doctor, memory care specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Cleveland Clinic South Pointe Hospital",
+      "city": "Warrensville Heights",
+      "state": "OH",
+      "zip": "44122",
+      "phone": "(419) 879-3317",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4384,
+      "longitude": -81.4966
+    },
+    {
+      "doctorId": "DOC124",
+      "firstName": "Carlos",
+      "lastName": "Jackson",
+      "specialty": "Plastic Surgery",
+      "specialties": [
+        "Plastic Surgery",
+        "Reconstructive Surgery"
+      ],
+      "clinicalTerms": "breast reconstruction, burn treatment, wound care, cosmetic surgery, hand surgery, cleft palate",
+      "clinicalAliases": "plastic surgeon, reconstructive surgeon, cosmetic surgeon, hand surgeon",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Vietnamese"
+      ],
+      "officeLocationName": "Berea Medical Associates",
+      "city": "Berea",
+      "state": "OH",
+      "zip": "44017",
+      "phone": "(419) 295-7937",
+      "offersOnlineScheduling": true,
+      "latitude": 41.368,
+      "longitude": -81.8599
+    },
+    {
+      "doctorId": "DOC125",
+      "firstName": "Carl",
+      "lastName": "Hill",
+      "specialty": "Vascular Surgery",
+      "specialties": [
+        "Vascular Surgery",
+        "Endovascular Surgery"
+      ],
+      "clinicalTerms": "varicose veins, peripheral artery disease, aortic aneurysm, carotid artery, blood vessel disease",
+      "clinicalAliases": "vascular surgeon, blood vessel doctor, artery surgeon, peripheral vascular specialist",
+      "providerType": "PA",
+      "UHProvider": "yes",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Arabic"
+      ],
+      "officeLocationName": "UH St. John Medical Center",
+      "city": "Westlake",
+      "state": "OH",
+      "zip": "44145",
+      "phone": "(330) 303-9317",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4593,
+      "longitude": -81.9195
+    },
+    {
+      "doctorId": "DOC126",
+      "firstName": "William",
+      "lastName": "Foster",
+      "specialty": "General Surgery",
+      "specialties": [
+        "General Surgery",
+        "Minimally Invasive Surgery"
+      ],
+      "clinicalTerms": "appendectomy, hernia, gallbladder removal, colon surgery, laparoscopic surgery, weight loss surgery",
+      "clinicalAliases": "general surgeon, surgeon, hernia doctor, gallbladder surgeon",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "French"
+      ],
+      "officeLocationName": "Summa Health Barberton Campus",
+      "city": "Barberton",
+      "state": "OH",
+      "zip": "44203",
+      "phone": "(419) 369-8170",
+      "offersOnlineScheduling": false,
+      "latitude": 41.0164,
+      "longitude": -81.6039
+    },
+    {
+      "doctorId": "DOC127",
+      "firstName": "Jonathan",
+      "lastName": "Murphy",
+      "specialty": "Emergency Medicine",
+      "specialties": [
+        "Emergency Medicine",
+        "Trauma Surgery"
+      ],
+      "clinicalTerms": "trauma, acute illness, chest pain, shortness of breath, poisoning, fractures, lacerations",
+      "clinicalAliases": "ER doctor, emergency physician, trauma doctor, urgent care physician",
+      "providerType": "PA",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Russian"
+      ],
+      "officeLocationName": "Lyndhurst Specialty Clinic",
+      "city": "Lyndhurst",
+      "state": "OH",
+      "zip": "44124",
+      "phone": "(234) 398-7026",
+      "offersOnlineScheduling": true,
+      "latitude": 41.5215,
+      "longitude": -81.4893
+    },
+    {
+      "doctorId": "DOC128",
+      "firstName": "Amir",
+      "lastName": "Rogers",
+      "specialty": "Sports Medicine",
+      "specialties": [
+        "Sports Medicine",
+        "Orthopedics"
+      ],
+      "clinicalTerms": "ACL tear, rotator cuff, concussion, overuse injuries, muscle strains, athletic performance",
+      "clinicalAliases": "sports doctor, sports medicine specialist, athletic injury doctor, team physician",
+      "providerType": "NP",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "MetroHealth Brecksville Health Center",
+      "city": "Brecksville",
+      "state": "OH",
+      "zip": "44141",
+      "phone": "(419) 341-5096",
+      "offersOnlineScheduling": false,
+      "latitude": 41.3196,
+      "longitude": -81.6268
+    },
+    {
+      "doctorId": "DOC129",
+      "firstName": "Cynthia",
+      "lastName": "Cox",
+      "specialty": "Palliative Care",
+      "specialties": [
+        "Palliative Care",
+        "Hospice Medicine"
+      ],
+      "clinicalTerms": "pain management, end of life care, symptom relief, terminal illness, comfort care",
+      "clinicalAliases": "palliative care doctor, hospice physician, comfort care specialist, end of life doctor",
+      "providerType": "DO",
+      "UHProvider": "yes",
+      "gender": "Female",
+      "languages": [
+        "English",
+        "French"
+      ],
+      "officeLocationName": "UH Portage Medical Center",
+      "city": "Ravenna",
+      "state": "OH",
+      "zip": "44266",
+      "phone": "(419) 350-8167",
+      "offersOnlineScheduling": false,
+      "latitude": 41.1594,
+      "longitude": -81.2427
+    },
+    {
+      "doctorId": "DOC130",
+      "firstName": "Samantha",
+      "lastName": "Liu",
+      "specialty": "Radiology",
+      "specialties": [
+        "Radiology",
+        "Interventional Radiology"
+      ],
+      "clinicalTerms": "imaging, MRI, CT scan, X-ray, ultrasound, biopsy, tumor ablation, diagnostic radiology",
+      "clinicalAliases": "radiologist, imaging specialist, X-ray doctor, interventional radiologist",
+      "providerType": "NP",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Akron Children's Hospital",
+      "city": "Akron",
+      "state": "OH",
+      "zip": "44308",
+      "phone": "(216) 583-4678",
+      "offersOnlineScheduling": false,
+      "latitude": 41.0858,
+      "longitude": -81.5216
+    },
+    {
+      "doctorId": "DOC131",
+      "firstName": "Harold",
+      "lastName": "Patterson",
+      "specialty": "Cardiology",
+      "specialties": [
+        "Cardiology",
+        "Interventional Cardiology"
+      ],
+      "clinicalTerms": "heart disease, hypertension, atrial fibrillation, chest pain, arrhythmia, heart failure, coronary artery disease",
+      "clinicalAliases": "heart doctor, cardiologist, cardiac specialist, heart specialist",
+      "providerType": "PA",
+      "UHProvider": "yes",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "UH Bedford Medical Center",
+      "city": "Bedford",
+      "state": "OH",
+      "zip": "44146",
+      "phone": "(234) 659-1086",
+      "offersOnlineScheduling": true,
+      "latitude": 41.389,
+      "longitude": -81.5389
+    },
+    {
+      "doctorId": "DOC132",
+      "firstName": "Scott",
+      "lastName": "Perez",
+      "specialty": "Dermatology",
+      "specialties": [
+        "Dermatology",
+        "Cosmetic Dermatology"
+      ],
+      "clinicalTerms": "acne, eczema, psoriasis, skin cancer, melanoma, rashes, skin infections, moles",
+      "clinicalAliases": "skin doctor, dermatologist, skin specialist, acne doctor",
+      "providerType": "MD",
+      "UHProvider": "yes",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Japanese"
+      ],
+      "officeLocationName": "UH Bedford Medical Center",
+      "city": "Bedford",
+      "state": "OH",
+      "zip": "44146",
+      "phone": "(216) 248-4906",
+      "offersOnlineScheduling": true,
+      "latitude": 41.3931,
+      "longitude": -81.5345
+    },
+    {
+      "doctorId": "DOC133",
+      "firstName": "Kenji",
+      "lastName": "Rodriguez",
+      "specialty": "Family Medicine",
+      "specialties": [
+        "Family Medicine",
+        "Primary Care"
+      ],
+      "clinicalTerms": "annual physicals, preventive care, chronic disease management, flu, diabetes, hypertension",
+      "clinicalAliases": "family doctor, primary care physician, general practitioner, PCP",
+      "providerType": "MD",
+      "UHProvider": "yes",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Polish"
+      ],
+      "officeLocationName": "UH Rainbow Babies & Children's Hospital",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44106",
+      "phone": "(440) 498-8032",
+      "offersOnlineScheduling": false,
+      "latitude": 41.5065,
+      "longitude": -81.6207
+    },
+    {
+      "doctorId": "DOC134",
+      "firstName": "Jonathan",
+      "lastName": "Wood",
+      "specialty": "Orthopedics",
+      "specialties": [
+        "Orthopedics",
+        "Sports Medicine"
+      ],
+      "clinicalTerms": "joint pain, fractures, arthritis, knee replacement, hip replacement, back pain, sports injuries",
+      "clinicalAliases": "bone doctor, orthopedic surgeon, joint specialist, sports doctor",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Polish"
+      ],
+      "officeLocationName": "Southwest General Health Center",
+      "city": "Middleburg Heights",
+      "state": "OH",
+      "zip": "44130",
+      "phone": "(419) 719-9316",
+      "offersOnlineScheduling": true,
+      "latitude": 41.3595,
+      "longitude": -81.8101
+    },
+    {
+      "doctorId": "DOC135",
+      "firstName": "Jasmine",
+      "lastName": "Garcia",
+      "specialty": "Obstetrics and Gynecology",
+      "specialties": [
+        "Obstetrics and Gynecology",
+        "Maternal Fetal Medicine"
+      ],
+      "clinicalTerms": "pregnancy, prenatal care, menopause, pelvic pain, fertility, cervical cancer, contraception",
+      "clinicalAliases": "OB/GYN, women's doctor, gynecologist, obstetrician",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English",
+        "Cantonese"
+      ],
+      "officeLocationName": "Lake Health TriPoint Medical Center",
+      "city": "Concord Township",
+      "state": "OH",
+      "zip": "44077",
+      "phone": "(216) 990-6447",
+      "offersOnlineScheduling": false,
+      "latitude": 41.6866,
+      "longitude": -81.2393
+    },
+    {
+      "doctorId": "DOC136",
+      "firstName": "Henry",
+      "lastName": "Hamilton",
+      "specialty": "Neurology",
+      "specialties": [
+        "Neurology",
+        "Neurophysiology"
+      ],
+      "clinicalTerms": "migraines, stroke, epilepsy, Parkinson's disease, multiple sclerosis, memory loss, headaches",
+      "clinicalAliases": "brain doctor, neurologist, nerve specialist, headache specialist",
+      "providerType": "PA",
+      "UHProvider": "yes",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "UH St. John Medical Center",
+      "city": "Westlake",
+      "state": "OH",
+      "zip": "44145",
+      "phone": "(216) 933-8498",
+      "offersOnlineScheduling": false,
+      "latitude": 41.4581,
+      "longitude": -81.9161
+    },
+    {
+      "doctorId": "DOC137",
+      "firstName": "Amanda",
+      "lastName": "Patterson",
+      "specialty": "Oncology",
+      "specialties": [
+        "Oncology",
+        "Hematology Oncology"
+      ],
+      "clinicalTerms": "cancer, chemotherapy, tumor, lymphoma, leukemia, breast cancer, lung cancer, colon cancer",
+      "clinicalAliases": "cancer doctor, oncologist, cancer specialist, tumor specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Cleveland Clinic - Main Campus",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44195",
+      "phone": "(419) 684-5150",
+      "offersOnlineScheduling": false,
+      "latitude": 41.507,
+      "longitude": -81.6974
+    },
+    {
+      "doctorId": "DOC138",
+      "firstName": "Alice",
+      "lastName": "Phillips",
+      "specialty": "Pediatrics",
+      "specialties": [
+        "Pediatrics",
+        "Adolescent Medicine"
+      ],
+      "clinicalTerms": "child health, vaccines, growth, developmental milestones, ear infections, childhood asthma",
+      "clinicalAliases": "kids doctor, pediatrician, child doctor, children's physician",
+      "providerType": "DO",
+      "UHProvider": "yes",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "UH Geauga Medical Center",
+      "city": "Chardon",
+      "state": "OH",
+      "zip": "44024",
+      "phone": "(234) 961-8204",
+      "offersOnlineScheduling": true,
+      "latitude": 41.5826,
+      "longitude": -81.2049
+    },
+    {
+      "doctorId": "DOC139",
+      "firstName": "Elizabeth",
+      "lastName": "Clark",
+      "specialty": "Pulmonology",
+      "specialties": [
+        "Pulmonology",
+        "Critical Care Medicine"
+      ],
+      "clinicalTerms": "asthma, COPD, pneumonia, breathing problems, lung disease, sleep apnea, bronchitis",
+      "clinicalAliases": "lung doctor, pulmonologist, breathing specialist, respiratory doctor",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English",
+        "Cantonese"
+      ],
+      "officeLocationName": "North Shore Family Practice",
+      "city": "Mentor",
+      "state": "OH",
+      "zip": "44060",
+      "phone": "(216) 640-3956",
+      "offersOnlineScheduling": true,
+      "latitude": 41.6681,
+      "longitude": -81.3409
+    },
+    {
+      "doctorId": "DOC140",
+      "firstName": "Paul",
+      "lastName": "Anderson",
+      "specialty": "Gastroenterology",
+      "specialties": [
+        "Gastroenterology",
+        "Hepatology"
+      ],
+      "clinicalTerms": "Crohn's disease, IBS, acid reflux, GERD, colonoscopy, colon cancer, ulcer, liver disease",
+      "clinicalAliases": "GI doctor, gastroenterologist, stomach doctor, digestive specialist, gut doctor",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Summa Health System - Akron City Hospital",
+      "city": "Akron",
+      "state": "OH",
+      "zip": "44304",
+      "phone": "(234) 559-8325",
+      "offersOnlineScheduling": false,
+      "latitude": 41.0803,
+      "longitude": -81.5292
+    },
+    {
+      "doctorId": "DOC141",
+      "firstName": "Wei",
+      "lastName": "Green",
+      "specialty": "Endocrinology",
+      "specialties": [
+        "Endocrinology",
+        "Diabetes Management"
+      ],
+      "clinicalTerms": "diabetes, thyroid disease, hypothyroidism, hyperthyroidism, obesity, hormonal disorders, adrenal disease",
+      "clinicalAliases": "diabetes doctor, endocrinologist, thyroid specialist, hormone doctor",
+      "providerType": "DO",
+      "UHProvider": "yes",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "UH Geauga Medical Center",
+      "city": "Chardon",
+      "state": "OH",
+      "zip": "44024",
+      "phone": "(440) 231-3339",
+      "offersOnlineScheduling": true,
+      "latitude": 41.5747,
+      "longitude": -81.2018
+    },
+    {
+      "doctorId": "DOC142",
+      "firstName": "Patricia",
+      "lastName": "Jackson",
+      "specialty": "Rheumatology",
+      "specialties": [
+        "Rheumatology",
+        "Immunology"
+      ],
+      "clinicalTerms": "rheumatoid arthritis, lupus, gout, fibromyalgia, joint inflammation, autoimmune disease",
+      "clinicalAliases": "arthritis doctor, rheumatologist, joint specialist, autoimmune specialist",
+      "providerType": "DO",
+      "UHProvider": "yes",
+      "gender": "Female",
+      "languages": [
+        "English",
+        "Romanian",
+        "Arabic"
+      ],
+      "officeLocationName": "UH Richmond Medical Center",
+      "city": "Richmond Heights",
+      "state": "OH",
+      "zip": "44143",
+      "phone": "(234) 579-7095",
+      "offersOnlineScheduling": true,
+      "latitude": 41.5544,
+      "longitude": -81.5014
+    },
+    {
+      "doctorId": "DOC143",
+      "firstName": "Joshua",
+      "lastName": "Kelly",
+      "specialty": "Ophthalmology",
+      "specialties": [
+        "Ophthalmology",
+        "Retina Surgery"
+      ],
+      "clinicalTerms": "glaucoma, cataracts, macular degeneration, eye infections, vision loss, diabetic retinopathy",
+      "clinicalAliases": "eye doctor, ophthalmologist, eye specialist, vision specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "French"
+      ],
+      "officeLocationName": "Aultman Hospital",
+      "city": "Canton",
+      "state": "OH",
+      "zip": "44710",
+      "phone": "(234) 730-7340",
+      "offersOnlineScheduling": true,
+      "latitude": 40.7979,
+      "longitude": -81.3769
+    },
+    {
+      "doctorId": "DOC144",
+      "firstName": "Brandon",
+      "lastName": "Coleman",
+      "specialty": "Otolaryngology",
+      "specialties": [
+        "Otolaryngology",
+        "Head and Neck Surgery"
+      ],
+      "clinicalTerms": "ear infections, hearing loss, sinusitis, tonsillitis, sleep apnea, nasal polyps, vertigo",
+      "clinicalAliases": "ENT doctor, ear nose throat, otolaryngologist, sinus specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Italian"
+      ],
+      "officeLocationName": "Cleveland Clinic South Pointe Hospital",
+      "city": "Warrensville Heights",
+      "state": "OH",
+      "zip": "44122",
+      "phone": "(440) 275-8406",
+      "offersOnlineScheduling": false,
+      "latitude": 41.4382,
+      "longitude": -81.5011
+    },
+    {
+      "doctorId": "DOC145",
+      "firstName": "Barbara",
+      "lastName": "Reynolds",
+      "specialty": "Urology",
+      "specialties": [
+        "Urology",
+        "Urologic Oncology"
+      ],
+      "clinicalTerms": "kidney stones, prostate cancer, bladder infections, UTI, incontinence, erectile dysfunction",
+      "clinicalAliases": "urologist, kidney stone doctor, prostate doctor, bladder specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Summa Health System - Akron City Hospital",
+      "city": "Akron",
+      "state": "OH",
+      "zip": "44304",
+      "phone": "(440) 928-3852",
+      "offersOnlineScheduling": true,
+      "latitude": 41.0804,
+      "longitude": -81.5252
+    },
+    {
+      "doctorId": "DOC146",
+      "firstName": "Eric",
+      "lastName": "Martin",
+      "specialty": "Psychiatry",
+      "specialties": [
+        "Psychiatry",
+        "Addiction Medicine"
+      ],
+      "clinicalTerms": "depression, anxiety, bipolar disorder, schizophrenia, PTSD, ADHD, addiction, mental health",
+      "clinicalAliases": "mental health doctor, psychiatrist, mood disorder specialist, behavioral health",
+      "providerType": "PA",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Ukrainian"
+      ],
+      "officeLocationName": "Cleveland Clinic - Main Campus",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44195",
+      "phone": "(234) 764-3126",
+      "offersOnlineScheduling": true,
+      "latitude": 41.506,
+      "longitude": -81.6982
+    },
+    {
+      "doctorId": "DOC147",
+      "firstName": "Matthew",
+      "lastName": "Hill",
+      "specialty": "Internal Medicine",
+      "specialties": [
+        "Internal Medicine",
+        "Hospitalist Medicine"
+      ],
+      "clinicalTerms": "adult medicine, chronic illness management, preventive care, hypertension, diabetes, infections",
+      "clinicalAliases": "internist, adult doctor, general internal medicine, hospital medicine",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Urdu"
+      ],
+      "officeLocationName": "Mercy Health - Lorain",
+      "city": "Lorain",
+      "state": "OH",
+      "zip": "44052",
+      "phone": "(216) 328-6194",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4579,
+      "longitude": -82.1802
+    },
+    {
+      "doctorId": "DOC148",
+      "firstName": "Erica",
+      "lastName": "Morales",
+      "specialty": "Nephrology",
+      "specialties": [
+        "Nephrology",
+        "Transplant Nephrology"
+      ],
+      "clinicalTerms": "kidney disease, chronic kidney disease, dialysis, kidney failure, hypertension, electrolyte disorders",
+      "clinicalAliases": "kidney doctor, nephrologist, dialysis specialist, kidney specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Independence Family Health",
+      "city": "Independence",
+      "state": "OH",
+      "zip": "44131",
+      "phone": "(440) 643-9238",
+      "offersOnlineScheduling": true,
+      "latitude": 41.3829,
+      "longitude": -81.633
+    },
+    {
+      "doctorId": "DOC149",
+      "firstName": "Kenneth",
+      "lastName": "Gomez",
+      "specialty": "Hematology",
+      "specialties": [
+        "Hematology",
+        "Blood Disorders"
+      ],
+      "clinicalTerms": "anemia, blood clots, sickle cell disease, hemophilia, lymphoma, leukemia, thrombosis",
+      "clinicalAliases": "blood doctor, hematologist, blood specialist, clotting disorder specialist",
+      "providerType": "MD",
+      "UHProvider": "yes",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Polish"
+      ],
+      "officeLocationName": "UH Bedford Medical Center",
+      "city": "Bedford",
+      "state": "OH",
+      "zip": "44146",
+      "phone": "(216) 456-4216",
+      "offersOnlineScheduling": true,
+      "latitude": 41.3906,
+      "longitude": -81.5402
+    },
+    {
+      "doctorId": "DOC150",
+      "firstName": "Raymond",
+      "lastName": "Jackson",
+      "specialty": "Infectious Disease",
+      "specialties": [
+        "Infectious Disease",
+        "Travel Medicine"
+      ],
+      "clinicalTerms": "HIV/AIDS, tuberculosis, hepatitis, sepsis, COVID-19, Lyme disease, tropical diseases, immunocompromised",
+      "clinicalAliases": "infection specialist, infectious disease doctor, ID doctor, HIV specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "St. Vincent Charity Medical Center",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44115",
+      "phone": "(440) 874-6531",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4941,
+      "longitude": -81.6625
+    },
+    {
+      "doctorId": "DOC151",
+      "firstName": "John",
+      "lastName": "Graham",
+      "specialty": "Allergy and Immunology",
+      "specialties": [
+        "Allergy and Immunology",
+        "Pediatric Allergy"
+      ],
+      "clinicalTerms": "food allergies, asthma, hay fever, hives, anaphylaxis, eczema, immune deficiency",
+      "clinicalAliases": "allergy doctor, allergist, immunologist, allergy specialist",
+      "providerType": "MD",
+      "UHProvider": "yes",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Portuguese"
+      ],
+      "officeLocationName": "UH Ahuja Medical Center",
+      "city": "Beachwood",
+      "state": "OH",
+      "zip": "44122",
+      "phone": "(234) 832-1496",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4689,
+      "longitude": -81.4937
+    },
+    {
+      "doctorId": "DOC152",
+      "firstName": "Samuel",
+      "lastName": "Myers",
+      "specialty": "Physical Medicine and Rehabilitation",
+      "specialties": [
+        "Physical Medicine and Rehabilitation",
+        "Pain Management"
+      ],
+      "clinicalTerms": "chronic pain, back pain, stroke rehabilitation, spinal cord injury, sports injuries, nerve pain",
+      "clinicalAliases": "PM&R doctor, rehabilitation doctor, pain management specialist, physiatrist",
+      "providerType": "NP",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Cantonese"
+      ],
+      "officeLocationName": "St. Vincent Charity Medical Center",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44115",
+      "phone": "(440) 650-7809",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4928,
+      "longitude": -81.6554
+    },
+    {
+      "doctorId": "DOC153",
+      "firstName": "Elizabeth",
+      "lastName": "Gray",
+      "specialty": "Geriatrics",
+      "specialties": [
+        "Geriatrics",
+        "Palliative Care"
+      ],
+      "clinicalTerms": "aging, dementia, Alzheimer's disease, fall prevention, polypharmacy, elder care, memory care",
+      "clinicalAliases": "senior doctor, geriatrician, elderly care doctor, memory care specialist",
+      "providerType": "DO",
+      "UHProvider": "yes",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "UH Bedford Medical Center",
+      "city": "Bedford",
+      "state": "OH",
+      "zip": "44146",
+      "phone": "(330) 727-2739",
+      "offersOnlineScheduling": true,
+      "latitude": 41.3907,
+      "longitude": -81.5346
+    },
+    {
+      "doctorId": "DOC154",
+      "firstName": "Ashley",
+      "lastName": "Scott",
+      "specialty": "Plastic Surgery",
+      "specialties": [
+        "Plastic Surgery",
+        "Reconstructive Surgery"
+      ],
+      "clinicalTerms": "breast reconstruction, burn treatment, wound care, cosmetic surgery, hand surgery, cleft palate",
+      "clinicalAliases": "plastic surgeon, reconstructive surgeon, cosmetic surgeon, hand surgeon",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Hillcrest Family Health Center",
+      "city": "Mayfield Heights",
+      "state": "OH",
+      "zip": "44124",
+      "phone": "(234) 454-3616",
+      "offersOnlineScheduling": true,
+      "latitude": 41.519,
+      "longitude": -81.4652
+    },
+    {
+      "doctorId": "DOC155",
+      "firstName": "Peter",
+      "lastName": "Lewis",
+      "specialty": "Vascular Surgery",
+      "specialties": [
+        "Vascular Surgery",
+        "Endovascular Surgery"
+      ],
+      "clinicalTerms": "varicose veins, peripheral artery disease, aortic aneurysm, carotid artery, blood vessel disease",
+      "clinicalAliases": "vascular surgeon, blood vessel doctor, artery surgeon, peripheral vascular specialist",
+      "providerType": "PA",
+      "UHProvider": "yes",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "UH Samaritan Medical Center",
+      "city": "Ashland",
+      "state": "OH",
+      "zip": "44805",
+      "phone": "(216) 602-9281",
+      "offersOnlineScheduling": true,
+      "latitude": 40.8684,
+      "longitude": -82.3178
+    },
+    {
+      "doctorId": "DOC156",
+      "firstName": "Christine",
+      "lastName": "Watson",
+      "specialty": "General Surgery",
+      "specialties": [
+        "General Surgery",
+        "Minimally Invasive Surgery"
+      ],
+      "clinicalTerms": "appendectomy, hernia, gallbladder removal, colon surgery, laparoscopic surgery, weight loss surgery",
+      "clinicalAliases": "general surgeon, surgeon, hernia doctor, gallbladder surgeon",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Akron Children's Hospital",
+      "city": "Akron",
+      "state": "OH",
+      "zip": "44308",
+      "phone": "(234) 492-9793",
+      "offersOnlineScheduling": false,
+      "latitude": 41.077,
+      "longitude": -81.5229
+    },
+    {
+      "doctorId": "DOC157",
+      "firstName": "Wei",
+      "lastName": "Thompson",
+      "specialty": "Emergency Medicine",
+      "specialties": [
+        "Emergency Medicine",
+        "Trauma Surgery"
+      ],
+      "clinicalTerms": "trauma, acute illness, chest pain, shortness of breath, poisoning, fractures, lacerations",
+      "clinicalAliases": "ER doctor, emergency physician, trauma doctor, urgent care physician",
+      "providerType": "DO",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Mandarin"
+      ],
+      "officeLocationName": "Cleveland Clinic South Pointe Hospital",
+      "city": "Warrensville Heights",
+      "state": "OH",
+      "zip": "44122",
+      "phone": "(440) 571-5728",
+      "offersOnlineScheduling": false,
+      "latitude": 41.4385,
+      "longitude": -81.4956
+    },
+    {
+      "doctorId": "DOC158",
+      "firstName": "Hassan",
+      "lastName": "Fisher",
+      "specialty": "Sports Medicine",
+      "specialties": [
+        "Sports Medicine",
+        "Orthopedics"
+      ],
+      "clinicalTerms": "ACL tear, rotator cuff, concussion, overuse injuries, muscle strains, athletic performance",
+      "clinicalAliases": "sports doctor, sports medicine specialist, athletic injury doctor, team physician",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "officeLocationName": "Willoughby Medical Group",
+      "city": "Willoughby",
+      "state": "OH",
+      "zip": "44094",
+      "phone": "(330) 771-6990",
+      "offersOnlineScheduling": true,
+      "latitude": 41.6368,
+      "longitude": -81.4058
+    },
+    {
+      "doctorId": "DOC159",
+      "firstName": "Isabella",
+      "lastName": "Edwards",
+      "specialty": "Palliative Care",
+      "specialties": [
+        "Palliative Care",
+        "Hospice Medicine"
+      ],
+      "clinicalTerms": "pain management, end of life care, symptom relief, terminal illness, comfort care",
+      "clinicalAliases": "palliative care doctor, hospice physician, comfort care specialist, end of life doctor",
+      "providerType": "DO",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Strongsville Medical Center",
+      "city": "Strongsville",
+      "state": "OH",
+      "zip": "44136",
+      "phone": "(440) 820-9446",
+      "offersOnlineScheduling": false,
+      "latitude": 41.3099,
+      "longitude": -81.8403
+    },
+    {
+      "doctorId": "DOC160",
+      "firstName": "Peter",
+      "lastName": "Lee",
+      "specialty": "Radiology",
+      "specialties": [
+        "Radiology",
+        "Interventional Radiology"
+      ],
+      "clinicalTerms": "imaging, MRI, CT scan, X-ray, ultrasound, biopsy, tumor ablation, diagnostic radiology",
+      "clinicalAliases": "radiologist, imaging specialist, X-ray doctor, interventional radiologist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Mercy Health - Lorain",
+      "city": "Lorain",
+      "state": "OH",
+      "zip": "44052",
+      "phone": "(419) 745-9025",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4578,
+      "longitude": -82.18
+    },
+    {
+      "doctorId": "DOC161",
+      "firstName": "Vikram",
+      "lastName": "Hamilton",
+      "specialty": "Cardiology",
+      "specialties": [
+        "Cardiology",
+        "Interventional Cardiology"
+      ],
+      "clinicalTerms": "heart disease, hypertension, atrial fibrillation, chest pain, arrhythmia, heart failure, coronary artery disease",
+      "clinicalAliases": "heart doctor, cardiologist, cardiac specialist, heart specialist",
+      "providerType": "NP",
+      "UHProvider": "yes",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "UH Ahuja Medical Center",
+      "city": "Beachwood",
+      "state": "OH",
+      "zip": "44122",
+      "phone": "(216) 811-8775",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4718,
+      "longitude": -81.4965
+    },
+    {
+      "doctorId": "DOC162",
+      "firstName": "Stephen",
+      "lastName": "Jenkins",
+      "specialty": "Dermatology",
+      "specialties": [
+        "Dermatology",
+        "Cosmetic Dermatology"
+      ],
+      "clinicalTerms": "acne, eczema, psoriasis, skin cancer, melanoma, rashes, skin infections, moles",
+      "clinicalAliases": "skin doctor, dermatologist, skin specialist, acne doctor",
+      "providerType": "MD",
+      "UHProvider": "yes",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "UH Geauga Medical Center",
+      "city": "Chardon",
+      "state": "OH",
+      "zip": "44024",
+      "phone": "(440) 232-2800",
+      "offersOnlineScheduling": false,
+      "latitude": 41.5797,
+      "longitude": -81.2065
+    },
+    {
+      "doctorId": "DOC163",
+      "firstName": "Carolyn",
+      "lastName": "Flores",
+      "specialty": "Family Medicine",
+      "specialties": [
+        "Family Medicine",
+        "Primary Care"
+      ],
+      "clinicalTerms": "annual physicals, preventive care, chronic disease management, flu, diabetes, hypertension",
+      "clinicalAliases": "family doctor, primary care physician, general practitioner, PCP",
+      "providerType": "MD",
+      "UHProvider": "yes",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "UH Bedford Medical Center",
+      "city": "Bedford",
+      "state": "OH",
+      "zip": "44146",
+      "phone": "(216) 922-3262",
+      "offersOnlineScheduling": true,
+      "latitude": 41.3917,
+      "longitude": -81.5398
+    },
+    {
+      "doctorId": "DOC164",
+      "firstName": "Walter",
+      "lastName": "Foster",
+      "specialty": "Orthopedics",
+      "specialties": [
+        "Orthopedics",
+        "Sports Medicine"
+      ],
+      "clinicalTerms": "joint pain, fractures, arthritis, knee replacement, hip replacement, back pain, sports injuries",
+      "clinicalAliases": "bone doctor, orthopedic surgeon, joint specialist, sports doctor",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Westshore Primary Care",
+      "city": "Westlake",
+      "state": "OH",
+      "zip": "44145",
+      "phone": "(419) 562-5331",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4551,
+      "longitude": -81.9287
+    },
+    {
+      "doctorId": "DOC165",
+      "firstName": "Brenda",
+      "lastName": "Green",
+      "specialty": "Obstetrics and Gynecology",
+      "specialties": [
+        "Obstetrics and Gynecology",
+        "Maternal Fetal Medicine"
+      ],
+      "clinicalTerms": "pregnancy, prenatal care, menopause, pelvic pain, fertility, cervical cancer, contraception",
+      "clinicalAliases": "OB/GYN, women's doctor, gynecologist, obstetrician",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Willoughby Medical Group",
+      "city": "Willoughby",
+      "state": "OH",
+      "zip": "44094",
+      "phone": "(234) 524-8861",
+      "offersOnlineScheduling": true,
+      "latitude": 41.637,
+      "longitude": -81.4063
+    },
+    {
+      "doctorId": "DOC166",
+      "firstName": "Gregory",
+      "lastName": "Martin",
+      "specialty": "Neurology",
+      "specialties": [
+        "Neurology",
+        "Neurophysiology"
+      ],
+      "clinicalTerms": "migraines, stroke, epilepsy, Parkinson's disease, multiple sclerosis, memory loss, headaches",
+      "clinicalAliases": "brain doctor, neurologist, nerve specialist, headache specialist",
+      "providerType": "NP",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Parma Heights Primary Care",
+      "city": "Parma Heights",
+      "state": "OH",
+      "zip": "44130",
+      "phone": "(440) 497-1689",
+      "offersOnlineScheduling": true,
+      "latitude": 41.3869,
+      "longitude": -81.763
+    },
+    {
+      "doctorId": "DOC167",
+      "firstName": "Arthur",
+      "lastName": "Nakamura",
+      "specialty": "Oncology",
+      "specialties": [
+        "Oncology",
+        "Hematology Oncology"
+      ],
+      "clinicalTerms": "cancer, chemotherapy, tumor, lymphoma, leukemia, breast cancer, lung cancer, colon cancer",
+      "clinicalAliases": "cancer doctor, oncologist, cancer specialist, tumor specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Ukrainian"
+      ],
+      "officeLocationName": "Hillcrest Family Health Center",
+      "city": "Mayfield Heights",
+      "state": "OH",
+      "zip": "44124",
+      "phone": "(419) 912-5450",
+      "offersOnlineScheduling": false,
+      "latitude": 41.5231,
+      "longitude": -81.4587
+    },
+    {
+      "doctorId": "DOC168",
+      "firstName": "Jonathan",
+      "lastName": "Sanchez",
+      "specialty": "Pediatrics",
+      "specialties": [
+        "Pediatrics",
+        "Adolescent Medicine"
+      ],
+      "clinicalTerms": "child health, vaccines, growth, developmental milestones, ear infections, childhood asthma",
+      "clinicalAliases": "kids doctor, pediatrician, child doctor, children's physician",
+      "providerType": "MD",
+      "UHProvider": "yes",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Urdu"
+      ],
+      "officeLocationName": "UH Geauga Medical Center",
+      "city": "Chardon",
+      "state": "OH",
+      "zip": "44024",
+      "phone": "(234) 302-3252",
+      "offersOnlineScheduling": false,
+      "latitude": 41.5806,
+      "longitude": -81.2029
+    },
+    {
+      "doctorId": "DOC169",
+      "firstName": "Edward",
+      "lastName": "Stewart",
+      "specialty": "Pulmonology",
+      "specialties": [
+        "Pulmonology",
+        "Critical Care Medicine"
+      ],
+      "clinicalTerms": "asthma, COPD, pneumonia, breathing problems, lung disease, sleep apnea, bronchitis",
+      "clinicalAliases": "lung doctor, pulmonologist, breathing specialist, respiratory doctor",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Amharic",
+        "Cantonese"
+      ],
+      "officeLocationName": "Westshore Primary Care",
+      "city": "Westlake",
+      "state": "OH",
+      "zip": "44145",
+      "phone": "(419) 437-9767",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4546,
+      "longitude": -81.9298
+    },
+    {
+      "doctorId": "DOC170",
+      "firstName": "Timothy",
+      "lastName": "Flores",
+      "specialty": "Gastroenterology",
+      "specialties": [
+        "Gastroenterology",
+        "Hepatology"
+      ],
+      "clinicalTerms": "Crohn's disease, IBS, acid reflux, GERD, colonoscopy, colon cancer, ulcer, liver disease",
+      "clinicalAliases": "GI doctor, gastroenterologist, stomach doctor, digestive specialist, gut doctor",
+      "providerType": "NP",
+      "UHProvider": "yes",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "UH St. John Medical Center",
+      "city": "Westlake",
+      "state": "OH",
+      "zip": "44145",
+      "phone": "(330) 238-1151",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4591,
+      "longitude": -81.9225
+    },
+    {
+      "doctorId": "DOC171",
+      "firstName": "Paul",
+      "lastName": "Nakamura",
+      "specialty": "Endocrinology",
+      "specialties": [
+        "Endocrinology",
+        "Diabetes Management"
+      ],
+      "clinicalTerms": "diabetes, thyroid disease, hypothyroidism, hyperthyroidism, obesity, hormonal disorders, adrenal disease",
+      "clinicalAliases": "diabetes doctor, endocrinologist, thyroid specialist, hormone doctor",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Summa Health Barberton Campus",
+      "city": "Barberton",
+      "state": "OH",
+      "zip": "44203",
+      "phone": "(440) 716-8668",
+      "offersOnlineScheduling": true,
+      "latitude": 41.0104,
+      "longitude": -81.6002
+    },
+    {
+      "doctorId": "DOC172",
+      "firstName": "Harold",
+      "lastName": "Lee",
+      "specialty": "Rheumatology",
+      "specialties": [
+        "Rheumatology",
+        "Immunology"
+      ],
+      "clinicalTerms": "rheumatoid arthritis, lupus, gout, fibromyalgia, joint inflammation, autoimmune disease",
+      "clinicalAliases": "arthritis doctor, rheumatologist, joint specialist, autoimmune specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Solon Medical Group",
+      "city": "Solon",
+      "state": "OH",
+      "zip": "44139",
+      "phone": "(419) 890-4164",
+      "offersOnlineScheduling": false,
+      "latitude": 41.3913,
+      "longitude": -81.4393
+    },
+    {
+      "doctorId": "DOC173",
+      "firstName": "Vanessa",
+      "lastName": "Bell",
+      "specialty": "Ophthalmology",
+      "specialties": [
+        "Ophthalmology",
+        "Retina Surgery"
+      ],
+      "clinicalTerms": "glaucoma, cataracts, macular degeneration, eye infections, vision loss, diabetic retinopathy",
+      "clinicalAliases": "eye doctor, ophthalmologist, eye specialist, vision specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Summa Health System - Akron City Hospital",
+      "city": "Akron",
+      "state": "OH",
+      "zip": "44304",
+      "phone": "(440) 206-5272",
+      "offersOnlineScheduling": true,
+      "latitude": 41.0746,
+      "longitude": -81.5256
+    },
+    {
+      "doctorId": "DOC174",
+      "firstName": "Frances",
+      "lastName": "Mensah",
+      "specialty": "Otolaryngology",
+      "specialties": [
+        "Otolaryngology",
+        "Head and Neck Surgery"
+      ],
+      "clinicalTerms": "ear infections, hearing loss, sinusitis, tonsillitis, sleep apnea, nasal polyps, vertigo",
+      "clinicalAliases": "ENT doctor, ear nose throat, otolaryngologist, sinus specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English",
+        "Tagalog"
+      ],
+      "officeLocationName": "Summa Health Barberton Campus",
+      "city": "Barberton",
+      "state": "OH",
+      "zip": "44203",
+      "phone": "(216) 883-2936",
+      "offersOnlineScheduling": true,
+      "latitude": 41.0106,
+      "longitude": -81.6029
+    },
+    {
+      "doctorId": "DOC175",
+      "firstName": "Anna",
+      "lastName": "Morales",
+      "specialty": "Urology",
+      "specialties": [
+        "Urology",
+        "Urologic Oncology"
+      ],
+      "clinicalTerms": "kidney stones, prostate cancer, bladder infections, UTI, incontinence, erectile dysfunction",
+      "clinicalAliases": "urologist, kidney stone doctor, prostate doctor, bladder specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Strongsville Medical Center",
+      "city": "Strongsville",
+      "state": "OH",
+      "zip": "44136",
+      "phone": "(330) 576-4618",
+      "offersOnlineScheduling": false,
+      "latitude": 41.3187,
+      "longitude": -81.8318
+    },
+    {
+      "doctorId": "DOC176",
+      "firstName": "Priya",
+      "lastName": "Lopez",
+      "specialty": "Psychiatry",
+      "specialties": [
+        "Psychiatry",
+        "Addiction Medicine"
+      ],
+      "clinicalTerms": "depression, anxiety, bipolar disorder, schizophrenia, PTSD, ADHD, addiction, mental health",
+      "clinicalAliases": "mental health doctor, psychiatrist, mood disorder specialist, behavioral health",
+      "providerType": "NP",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Solon Medical Group",
+      "city": "Solon",
+      "state": "OH",
+      "zip": "44139",
+      "phone": "(419) 880-4578",
+      "offersOnlineScheduling": true,
+      "latitude": 41.3923,
+      "longitude": -81.4404
+    },
+    {
+      "doctorId": "DOC177",
+      "firstName": "Mark",
+      "lastName": "Kelly",
+      "specialty": "Internal Medicine",
+      "specialties": [
+        "Internal Medicine",
+        "Hospitalist Medicine"
+      ],
+      "clinicalTerms": "adult medicine, chronic illness management, preventive care, hypertension, diabetes, infections",
+      "clinicalAliases": "internist, adult doctor, general internal medicine, hospital medicine",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Ukrainian"
+      ],
+      "officeLocationName": "Hillcrest Family Health Center",
+      "city": "Mayfield Heights",
+      "state": "OH",
+      "zip": "44124",
+      "phone": "(440) 786-9792",
+      "offersOnlineScheduling": false,
+      "latitude": 41.5218,
+      "longitude": -81.4626
+    },
+    {
+      "doctorId": "DOC178",
+      "firstName": "Calvin",
+      "lastName": "Murphy",
+      "specialty": "Nephrology",
+      "specialties": [
+        "Nephrology",
+        "Transplant Nephrology"
+      ],
+      "clinicalTerms": "kidney disease, chronic kidney disease, dialysis, kidney failure, hypertension, electrolyte disorders",
+      "clinicalAliases": "kidney doctor, nephrologist, dialysis specialist, kidney specialist",
+      "providerType": "PA",
+      "UHProvider": "yes",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Polish"
+      ],
+      "officeLocationName": "UH Rainbow Babies & Children's Hospital",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44106",
+      "phone": "(216) 664-3161",
+      "offersOnlineScheduling": true,
+      "latitude": 41.5049,
+      "longitude": -81.6185
+    },
+    {
+      "doctorId": "DOC179",
+      "firstName": "Michelle",
+      "lastName": "Diaz",
+      "specialty": "Hematology",
+      "specialties": [
+        "Hematology",
+        "Blood Disorders"
+      ],
+      "clinicalTerms": "anemia, blood clots, sickle cell disease, hemophilia, lymphoma, leukemia, thrombosis",
+      "clinicalAliases": "blood doctor, hematologist, blood specialist, clotting disorder specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "officeLocationName": "Solon Medical Group",
+      "city": "Solon",
+      "state": "OH",
+      "zip": "44139",
+      "phone": "(419) 274-1742",
+      "offersOnlineScheduling": true,
+      "latitude": 41.3915,
+      "longitude": -81.4434
+    },
+    {
+      "doctorId": "DOC180",
+      "firstName": "Daniel",
+      "lastName": "Tanaka",
+      "specialty": "Infectious Disease",
+      "specialties": [
+        "Infectious Disease",
+        "Travel Medicine"
+      ],
+      "clinicalTerms": "HIV/AIDS, tuberculosis, hepatitis, sepsis, COVID-19, Lyme disease, tropical diseases, immunocompromised",
+      "clinicalAliases": "infection specialist, infectious disease doctor, ID doctor, HIV specialist",
+      "providerType": "MD",
+      "UHProvider": "yes",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Arabic"
+      ],
+      "officeLocationName": "UH Richmond Medical Center",
+      "city": "Richmond Heights",
+      "state": "OH",
+      "zip": "44143",
+      "phone": "(234) 583-7266",
+      "offersOnlineScheduling": true,
+      "latitude": 41.5619,
+      "longitude": -81.5032
+    },
+    {
+      "doctorId": "DOC181",
+      "firstName": "Donna",
+      "lastName": "Anderson",
+      "specialty": "Allergy and Immunology",
+      "specialties": [
+        "Allergy and Immunology",
+        "Pediatric Allergy"
+      ],
+      "clinicalTerms": "food allergies, asthma, hay fever, hives, anaphylaxis, eczema, immune deficiency",
+      "clinicalAliases": "allergy doctor, allergist, immunologist, allergy specialist",
+      "providerType": "DO",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English",
+        "Ukrainian"
+      ],
+      "officeLocationName": "Twinsburg Internal Medicine",
+      "city": "Twinsburg",
+      "state": "OH",
+      "zip": "44087",
+      "phone": "(440) 945-4648",
+      "offersOnlineScheduling": true,
+      "latitude": 41.3086,
+      "longitude": -81.4382
+    },
+    {
+      "doctorId": "DOC182",
+      "firstName": "Patrick",
+      "lastName": "Rogers",
+      "specialty": "Physical Medicine and Rehabilitation",
+      "specialties": [
+        "Physical Medicine and Rehabilitation",
+        "Pain Management"
+      ],
+      "clinicalTerms": "chronic pain, back pain, stroke rehabilitation, spinal cord injury, sports injuries, nerve pain",
+      "clinicalAliases": "PM&R doctor, rehabilitation doctor, pain management specialist, physiatrist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Tagalog"
+      ],
+      "officeLocationName": "Twinsburg Internal Medicine",
+      "city": "Twinsburg",
+      "state": "OH",
+      "zip": "44087",
+      "phone": "(440) 942-2848",
+      "offersOnlineScheduling": false,
+      "latitude": 41.3115,
+      "longitude": -81.443
+    },
+    {
+      "doctorId": "DOC183",
+      "firstName": "Lisa",
+      "lastName": "Allen",
+      "specialty": "Geriatrics",
+      "specialties": [
+        "Geriatrics",
+        "Palliative Care"
+      ],
+      "clinicalTerms": "aging, dementia, Alzheimer's disease, fall prevention, polypharmacy, elder care, memory care",
+      "clinicalAliases": "senior doctor, geriatrician, elderly care doctor, memory care specialist",
+      "providerType": "PA",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Cleveland Clinic Fairview Hospital",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44126",
+      "phone": "(216) 450-1724",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4483,
+      "longitude": -81.822
+    },
+    {
+      "doctorId": "DOC184",
+      "firstName": "Yuki",
+      "lastName": "Perez",
+      "specialty": "Plastic Surgery",
+      "specialties": [
+        "Plastic Surgery",
+        "Reconstructive Surgery"
+      ],
+      "clinicalTerms": "breast reconstruction, burn treatment, wound care, cosmetic surgery, hand surgery, cleft palate",
+      "clinicalAliases": "plastic surgeon, reconstructive surgeon, cosmetic surgeon, hand surgeon",
+      "providerType": "MD",
+      "UHProvider": "yes",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "UH Geauga Medical Center",
+      "city": "Chardon",
+      "state": "OH",
+      "zip": "44024",
+      "phone": "(330) 791-6253",
+      "offersOnlineScheduling": false,
+      "latitude": 41.5753,
+      "longitude": -81.1983
+    },
+    {
+      "doctorId": "DOC185",
+      "firstName": "Olivia",
+      "lastName": "Hall",
+      "specialty": "Vascular Surgery",
+      "specialties": [
+        "Vascular Surgery",
+        "Endovascular Surgery"
+      ],
+      "clinicalTerms": "varicose veins, peripheral artery disease, aortic aneurysm, carotid artery, blood vessel disease",
+      "clinicalAliases": "vascular surgeon, blood vessel doctor, artery surgeon, peripheral vascular specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Southwest General Health Center",
+      "city": "Middleburg Heights",
+      "state": "OH",
+      "zip": "44130",
+      "phone": "(234) 769-9120",
+      "offersOnlineScheduling": false,
+      "latitude": 41.3606,
+      "longitude": -81.8162
+    },
+    {
+      "doctorId": "DOC186",
+      "firstName": "Joe",
+      "lastName": "Simmons",
+      "specialty": "General Surgery",
+      "specialties": [
+        "General Surgery",
+        "Minimally Invasive Surgery"
+      ],
+      "clinicalTerms": "appendectomy, hernia, gallbladder removal, colon surgery, laparoscopic surgery, weight loss surgery",
+      "clinicalAliases": "general surgeon, surgeon, hernia doctor, gallbladder surgeon",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "French"
+      ],
+      "officeLocationName": "Independence Family Health",
+      "city": "Independence",
+      "state": "OH",
+      "zip": "44131",
+      "phone": "(234) 446-4692",
+      "offersOnlineScheduling": true,
+      "latitude": 41.3827,
+      "longitude": -81.6376
+    },
+    {
+      "doctorId": "DOC187",
+      "firstName": "Erica",
+      "lastName": "Ali",
+      "specialty": "Emergency Medicine",
+      "specialties": [
+        "Emergency Medicine",
+        "Trauma Surgery"
+      ],
+      "clinicalTerms": "trauma, acute illness, chest pain, shortness of breath, poisoning, fractures, lacerations",
+      "clinicalAliases": "ER doctor, emergency physician, trauma doctor, urgent care physician",
+      "providerType": "MD",
+      "UHProvider": "yes",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "UH Geauga Medical Center",
+      "city": "Chardon",
+      "state": "OH",
+      "zip": "44024",
+      "phone": "(330) 408-6411",
+      "offersOnlineScheduling": true,
+      "latitude": 41.5795,
+      "longitude": -81.1985
+    },
+    {
+      "doctorId": "DOC188",
+      "firstName": "Cynthia",
+      "lastName": "Taylor",
+      "specialty": "Sports Medicine",
+      "specialties": [
+        "Sports Medicine",
+        "Orthopedics"
+      ],
+      "clinicalTerms": "ACL tear, rotator cuff, concussion, overuse injuries, muscle strains, athletic performance",
+      "clinicalAliases": "sports doctor, sports medicine specialist, athletic injury doctor, team physician",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English",
+        "Somali"
+      ],
+      "officeLocationName": "Twinsburg Internal Medicine",
+      "city": "Twinsburg",
+      "state": "OH",
+      "zip": "44087",
+      "phone": "(216) 392-4555",
+      "offersOnlineScheduling": true,
+      "latitude": 41.3145,
+      "longitude": -81.4449
+    },
+    {
+      "doctorId": "DOC189",
+      "firstName": "Patrick",
+      "lastName": "Mensah",
+      "specialty": "Palliative Care",
+      "specialties": [
+        "Palliative Care",
+        "Hospice Medicine"
+      ],
+      "clinicalTerms": "pain management, end of life care, symptom relief, terminal illness, comfort care",
+      "clinicalAliases": "palliative care doctor, hospice physician, comfort care specialist, end of life doctor",
+      "providerType": "DO",
+      "UHProvider": "yes",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "University Hospitals Cleveland Medical Center",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44106",
+      "phone": "(440) 912-4350",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4995,
+      "longitude": -81.6258
+    },
+    {
+      "doctorId": "DOC190",
+      "firstName": "Ananya",
+      "lastName": "Campbell",
+      "specialty": "Radiology",
+      "specialties": [
+        "Radiology",
+        "Interventional Radiology"
+      ],
+      "clinicalTerms": "imaging, MRI, CT scan, X-ray, ultrasound, biopsy, tumor ablation, diagnostic radiology",
+      "clinicalAliases": "radiologist, imaging specialist, X-ray doctor, interventional radiologist",
+      "providerType": "DO",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English",
+        "Tagalog"
+      ],
+      "officeLocationName": "MetroHealth Brecksville Health Center",
+      "city": "Brecksville",
+      "state": "OH",
+      "zip": "44141",
+      "phone": "(234) 677-2615",
+      "offersOnlineScheduling": true,
+      "latitude": 41.3156,
+      "longitude": -81.6265
+    },
+    {
+      "doctorId": "DOC191",
+      "firstName": "Carolyn",
+      "lastName": "Ali",
+      "specialty": "Cardiology",
+      "specialties": [
+        "Cardiology",
+        "Interventional Cardiology"
+      ],
+      "clinicalTerms": "heart disease, hypertension, atrial fibrillation, chest pain, arrhythmia, heart failure, coronary artery disease",
+      "clinicalAliases": "heart doctor, cardiologist, cardiac specialist, heart specialist",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Cleveland Clinic Fairview Hospital",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44126",
+      "phone": "(216) 467-7841",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4513,
+      "longitude": -81.8238
+    },
+    {
+      "doctorId": "DOC192",
+      "firstName": "Margaret",
+      "lastName": "Young",
+      "specialty": "Dermatology",
+      "specialties": [
+        "Dermatology",
+        "Cosmetic Dermatology"
+      ],
+      "clinicalTerms": "acne, eczema, psoriasis, skin cancer, melanoma, rashes, skin infections, moles",
+      "clinicalAliases": "skin doctor, dermatologist, skin specialist, acne doctor",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Lake Health TriPoint Medical Center",
+      "city": "Concord Township",
+      "state": "OH",
+      "zip": "44077",
+      "phone": "(330) 981-9005",
+      "offersOnlineScheduling": true,
+      "latitude": 41.6825,
+      "longitude": -81.2393
+    },
+    {
+      "doctorId": "DOC193",
+      "firstName": "Courtney",
+      "lastName": "Gonzalez",
+      "specialty": "Family Medicine",
+      "specialties": [
+        "Family Medicine",
+        "Primary Care"
+      ],
+      "clinicalTerms": "annual physicals, preventive care, chronic disease management, flu, diabetes, hypertension",
+      "clinicalAliases": "family doctor, primary care physician, general practitioner, PCP",
+      "providerType": "PA",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English",
+        "Ukrainian"
+      ],
+      "officeLocationName": "Akron Children's Hospital",
+      "city": "Akron",
+      "state": "OH",
+      "zip": "44308",
+      "phone": "(216) 736-1554",
+      "offersOnlineScheduling": true,
+      "latitude": 41.0782,
+      "longitude": -81.5185
+    },
+    {
+      "doctorId": "DOC194",
+      "firstName": "Christopher",
+      "lastName": "Fisher",
+      "specialty": "Orthopedics",
+      "specialties": [
+        "Orthopedics",
+        "Sports Medicine"
+      ],
+      "clinicalTerms": "joint pain, fractures, arthritis, knee replacement, hip replacement, back pain, sports injuries",
+      "clinicalAliases": "bone doctor, orthopedic surgeon, joint specialist, sports doctor",
+      "providerType": "MD",
+      "UHProvider": "yes",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Arabic",
+        "Ukrainian"
+      ],
+      "officeLocationName": "University Hospitals Cleveland Medical Center",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44106",
+      "phone": "(234) 582-1990",
+      "offersOnlineScheduling": true,
+      "latitude": 41.5015,
+      "longitude": -81.6193
+    },
+    {
+      "doctorId": "DOC195",
+      "firstName": "Omar",
+      "lastName": "Foster",
+      "specialty": "Obstetrics and Gynecology",
+      "specialties": [
+        "Obstetrics and Gynecology",
+        "Maternal Fetal Medicine"
+      ],
+      "clinicalTerms": "pregnancy, prenatal care, menopause, pelvic pain, fertility, cervical cancer, contraception",
+      "clinicalAliases": "OB/GYN, women's doctor, gynecologist, obstetrician",
+      "providerType": "NP",
+      "UHProvider": "No",
+      "gender": "Male",
+      "languages": [
+        "English",
+        "Polish"
+      ],
+      "officeLocationName": "North Shore Family Practice",
+      "city": "Mentor",
+      "state": "OH",
+      "zip": "44060",
+      "phone": "(419) 493-1280",
+      "offersOnlineScheduling": true,
+      "latitude": 41.6614,
+      "longitude": -81.3393
+    },
+    {
+      "doctorId": "DOC196",
+      "firstName": "Maria",
+      "lastName": "Hernandez",
+      "specialty": "Neurology",
+      "specialties": [
+        "Neurology",
+        "Neurophysiology"
+      ],
+      "clinicalTerms": "migraines, stroke, epilepsy, Parkinson's disease, multiple sclerosis, memory loss, headaches",
+      "clinicalAliases": "brain doctor, neurologist, nerve specialist, headache specialist",
+      "providerType": "MD",
+      "UHProvider": "yes",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "UH Portage Medical Center",
+      "city": "Ravenna",
+      "state": "OH",
+      "zip": "44266",
+      "phone": "(330) 606-2294",
+      "offersOnlineScheduling": true,
+      "latitude": 41.1575,
+      "longitude": -81.2455
+    },
+    {
+      "doctorId": "DOC197",
+      "firstName": "Courtney",
+      "lastName": "Richardson",
+      "specialty": "Oncology",
+      "specialties": [
+        "Oncology",
+        "Hematology Oncology"
+      ],
+      "clinicalTerms": "cancer, chemotherapy, tumor, lymphoma, leukemia, breast cancer, lung cancer, colon cancer",
+      "clinicalAliases": "cancer doctor, oncologist, cancer specialist, tumor specialist",
+      "providerType": "DO",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "Cleveland Clinic Marymount Hospital",
+      "city": "Garfield Heights",
+      "state": "OH",
+      "zip": "44125",
+      "phone": "(216) 295-7640",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4206,
+      "longitude": -81.6109
+    },
+    {
+      "doctorId": "DOC198",
+      "firstName": "Vikram",
+      "lastName": "Davis",
+      "specialty": "Pediatrics",
+      "specialties": [
+        "Pediatrics",
+        "Adolescent Medicine"
+      ],
+      "clinicalTerms": "child health, vaccines, growth, developmental milestones, ear infections, childhood asthma",
+      "clinicalAliases": "kids doctor, pediatrician, child doctor, children's physician",
+      "providerType": "NP",
+      "UHProvider": "yes",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "University Hospitals Cleveland Medical Center",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44106",
+      "phone": "(216) 740-1697",
+      "offersOnlineScheduling": false,
+      "latitude": 41.5044,
+      "longitude": -81.6269
+    },
+    {
+      "doctorId": "DOC199",
+      "firstName": "Vikram",
+      "lastName": "Scott",
+      "specialty": "Pulmonology",
+      "specialties": [
+        "Pulmonology",
+        "Critical Care Medicine"
+      ],
+      "clinicalTerms": "asthma, COPD, pneumonia, breathing problems, lung disease, sleep apnea, bronchitis",
+      "clinicalAliases": "lung doctor, pulmonologist, breathing specialist, respiratory doctor",
+      "providerType": "MD",
+      "UHProvider": "yes",
+      "gender": "Male",
+      "languages": [
+        "English"
+      ],
+      "officeLocationName": "UH Elyria Medical Center",
+      "city": "Elyria",
+      "state": "OH",
+      "zip": "44035",
+      "phone": "(216) 383-6152",
+      "offersOnlineScheduling": false,
+      "latitude": 41.3726,
+      "longitude": -82.1056
+    },
+    {
+      "doctorId": "DOC200",
+      "firstName": "Rachel",
+      "lastName": "Barnes",
+      "specialty": "Gastroenterology",
+      "specialties": [
+        "Gastroenterology",
+        "Hepatology"
+      ],
+      "clinicalTerms": "Crohn's disease, IBS, acid reflux, GERD, colonoscopy, colon cancer, ulcer, liver disease",
+      "clinicalAliases": "GI doctor, gastroenterologist, stomach doctor, digestive specialist, gut doctor",
+      "providerType": "MD",
+      "UHProvider": "No",
+      "gender": "Female",
+      "languages": [
+        "English",
+        "Punjabi"
+      ],
+      "officeLocationName": "Mercy Health - Lorain",
+      "city": "Lorain",
+      "state": "OH",
+      "zip": "44052",
+      "phone": "(419) 539-7288",
+      "offersOnlineScheduling": true,
+      "latitude": 41.4572,
+      "longitude": -82.1844
+    }
+  ]
+}
