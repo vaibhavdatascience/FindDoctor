@@ -4,57 +4,69 @@ This diagram shows the function-level call flow across files from user chat inpu
 
 ```mermaid
 flowchart TD
-    A[UI: sendMessage<br/>src/FindDoctor.Web/Pages/Index.cshtml] --> B[HTTP POST /api/chat<br/>Program.cs MapPost]
-    B --> C[ChatEndpoint(request, agent, logger)<br/>src/FindDoctor.Web/Program.cs]
-    C --> D[AgentOrchestrator.ProcessUserQueryAsync(query, userLat, userLon)<br/>src/FindDoctor.Web/Services/AgentOrchestrator.cs]
+    A["UI: sendMessage
+    Index.cshtml"] --> B["HTTP POST /api/chat
+    Program.cs MapPost"]
+    B --> C["ChatEndpoint
+    Program.cs"]
+    C --> D["AgentOrchestrator.ProcessUserQueryAsync
+    AgentOrchestrator.cs"]
 
     D --> E{Extract filters}
-    E -->|Primary| F[ExtractSearchFiltersAsync(userQuery)]
-    E -->|OpenAI failure| G[BuildFallbackFilters(userQuery)]
+    E -->|Primary| F["ExtractSearchFiltersAsync"]
+    E -->|OpenAI failure| G["BuildFallbackFilters"]
 
-    F --> H[NormalizeFilters(userQuery, filters)]
+    F --> H["NormalizeFilters"]
     G --> H
 
-    H --> I{filters.SearchIsAmbiguous?}
-    I -->|Yes| J[BuildClarifyingQuestion(filters)]
-    J --> K[Return ChatSearchResponse<br/>RequiresClarification=true]
+    H --> I{SearchIsAmbiguous?}
+    I -->|Yes| J["BuildClarifyingQuestion"]
+    J --> K["Return ChatSearchResponse
+    RequiresClarification = true"]
 
-    I -->|No| L[ResolveEffectiveCoordinatesAsync(userQuery, filters, userLat, userLon)]
+    I -->|No| L["ResolveEffectiveCoordinatesAsync
+    AgentOrchestrator.cs"]
 
-    L --> M[IsNearMeQuery(userQuery, filters.Location)]
-    L --> N[TryExtractExplicitLocation(userQuery, filters.Location)]
+    L --> M["IsNearMeQuery"]
+    L --> N["TryExtractExplicitLocation"]
     N --> O{Explicit location found?}
-    O -->|Yes| P[AzureSearchService.ResolveCoordinatesFromLocationAsync(locationText)<br/>src/FindDoctor.Web/Services/AzureSearchService.cs]
-    O -->|No| Q[Use browser coords if available]
+    O -->|Yes| P["ResolveCoordinatesFromLocationAsync
+    AzureSearchService.cs"]
+    O -->|No| Q["Use browser coords if available"]
 
-    P --> R[HybridSearchAsync(filters, userQuery, effectiveLat, effectiveLon)<br/>src/FindDoctor.Web/Services/AzureSearchService.cs]
+    P --> R["HybridSearchAsync
+    AzureSearchService.cs"]
     Q --> R
 
-    R --> S[BuildSearchOptions(filters, lat, lon)]
-    R --> T[BuildSearchQuery(filters, tolerant=false)]
-    R --> U[_searchClient.SearchAsync(query, options)]
-    U --> V[IsRelevantConditionMatch(filters, doc)]
-    V --> W[MapToDoctorModel(doc)]
-    V --> X[CalculateDistance(lat/lon, docLat/lon)]
-    V --> Y[CalculateRankingScore(relevance, lat/lon, docLat/lon)]
+    R --> S["BuildSearchOptions"]
+    R --> T["BuildSearchQuery - strict"]
+    R --> U["SearchClient.SearchAsync"]
+    U --> V["IsRelevantConditionMatch"]
+    V --> W["MapToDoctorModel"]
+    V --> X["CalculateDistance - Haversine"]
+    V --> Y["CalculateRankingScore - 70/30 blend"]
 
-    R --> Z{No results and query != * ?}
-    Z -->|Yes| AA[BuildSearchQuery(filters, tolerant=true)]
-    AA --> AB[Retry _searchClient.SearchAsync]
+    R --> Z{No results?}
+    Z -->|Yes| AA["BuildSearchQuery - tolerant"]
+    AA --> AB["Retry SearchAsync"]
     AB --> V
-    Z -->|No| AC[Skip tolerant retry]
+    Z -->|No| AC["Skip tolerant retry"]
 
-    W --> AD[Sort + Top 5<br/>with coords: distance asc, then ranking desc<br/>without coords: UH first, then ranking desc]
+    W --> AD["Sort + Top 5
+    with coords: distance asc
+    without coords: UH first then ranking desc"]
     X --> AD
     Y --> AD
     AC --> AD
 
-    AD --> AE[Return List<DoctorSearchResult>]
-    AE --> AF[FormatResultsMessage(results, filters)<br/>AgentOrchestrator]
-    AF --> AG[Return ChatSearchResponse to ChatEndpoint]
-    AG --> AH[HTTP JSON response /api/chat]
-    AH --> AI[UI: addAssistantMessage(data)<br/>src/FindDoctor.Web/Pages/Index.cshtml]
-    AI --> AJ[Doctor cards + summary rendered to user]
+    AD --> AE["Return List of DoctorSearchResult"]
+    AE --> AF["FormatResultsMessage
+    AgentOrchestrator.cs"]
+    AF --> AG["Return ChatSearchResponse"]
+    AG --> AH["HTTP JSON response /api/chat"]
+    AH --> AI["UI: addAssistantMessage
+    Index.cshtml"]
+    AI --> AJ["Doctor cards rendered to user"]
 
     K --> AH
 ```
