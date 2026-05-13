@@ -32,6 +32,7 @@ FindDoctor is an ASP.NET Core 8 Razor Pages application that supports natural-la
 Core capabilities:
 - Parse user intent from free-text queries.
 - Search indexed provider data in Azure AI Search.
+- Pre-filter by geolocation radius when location anchor is available.
 - Rank results by relevance and distance.
 - Support location-aware behavior:
 - near me uses browser coordinates.
@@ -89,6 +90,9 @@ External services:
 - [src/FindDoctor.Web/Services/AzureSearchService.cs](src/FindDoctor.Web/Services/AzureSearchService.cs)
 - Resolves explicit location text to coordinates from indexed data.
 - Builds strict Lucene query from filters.
+- Builds OData geo filter when coordinates exist:
+- geo.distance(GeoLocation, geography'POINT(lon lat)') le radiusKm
+- Uses default radius 50 miles (80.4672 km) when no explicit radius is provided.
 - Executes semantic-enabled search.
 - Applies condition relevance guard.
 - Retries with tolerant matching when strict query returns zero.
@@ -101,7 +105,7 @@ External services:
 - [src/FindDoctor.Web/Utilities/SearchIndexCreationService.cs](src/FindDoctor.Web/Utilities/SearchIndexCreationService.cs)
 - Idempotent index provisioning at startup.
 - Creates full schema when index is missing.
-- Adds UHProvider field if existing index is older.
+- Adds UHProvider and GeoLocation fields if existing index is older.
 - Configures semantic search profile default.
 
 ### Data ingestion
@@ -110,6 +114,10 @@ External services:
 - Supports two JSON shapes:
 - wrapped object: { "doctors": [...] }
 - direct array: [ ... ]
+- Supports flattened indexing from nested provider-location JSON.
+- Emits one index document per location (Option 1 flattening).
+- Builds stable location-level keys so each provider location can be independently filtered and ranked.
+- Populates GeoLocation for distance filtering.
 - Includes recovery parser for malformed records.
 - Converts source records to index documents.
 - Uploads in batches using MergeOrUpload.
@@ -164,9 +172,15 @@ Decision rules:
 Why this matters:
 - It avoids misleading distance output when the user explicitly requested a different location anchor.
 
+Radius behavior:
+- When a location anchor exists (near me or explicit location), search is constrained to a 50-mile radius before ranking.
+- If no providers are found within the radius, response message is:
+- No provider available near you. Modify the search and search again.
+
 ## 6. Ranking and sorting behavior
 
 If coordinates are available:
+- Search results are already constrained to providers within 50 miles.
 - Primary sort: distance ascending.
 - Secondary sort: ranking score descending.
 - Result size: top 5.
@@ -190,7 +204,7 @@ SimpleField is used for exact semantics:
 - DoctorId, ProviderType, UHProvider, Gender, State, Phone, OffersOnlineScheduling, Latitude, Longitude.
 
 Filterable fields support deterministic constraints:
-- UHProvider, Gender, City, State, Zip, OffersOnlineScheduling, Latitude, Longitude, and key fields.
+- UHProvider, Gender, City, State, Zip, OffersOnlineScheduling, Latitude, Longitude, GeoLocation, and key fields.
 
 Sortable fields are limited to stable string fields:
 - FirstName and LastName.
@@ -271,7 +285,7 @@ function ResolveEffectiveCoordinates(query, filters, browserLat, browserLon):
 
 ```text
 function HybridSearch(filters, query, lat, lon):
-    options = BuildSearchOptions(filters, lat, lon)
+    options = BuildSearchOptions(filters, lat, lon, radiusMiles=50)
 
     strictQuery = BuildSearchQuery(filters, tolerant=false)
     results = Execute(strictQuery, options)
@@ -305,7 +319,10 @@ function IngestJson(json):
     if doctors empty:
         throw
 
-    for batch in doctors.chunk(100):
+    // Flatten nested source into one searchable document per location.
+    flattenedDocs = FlattenToLocationDocuments(doctors)
+
+    for batch in flattenedDocs.chunk(100):
         docs = ConvertToSearchDocuments(batch)
         IndexDocuments.MergeOrUpload(docs)
 ```
@@ -342,3 +359,4 @@ UI request payload issues:
 - Local blob authorization failures are expected without proper identity/RBAC; fallback ingestion keeps the app functional.
 - Semantic configuration name in search options must match the index definition default.
 - Keep local sample data copied to output for fallback ingestion reliability.
+- If migrating from pre-flattening data to location-level flattened keys/GeoLocation, run a one-time index rebuild to avoid stale legacy documents.

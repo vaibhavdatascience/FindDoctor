@@ -113,6 +113,10 @@ At startup, the application:
 2. Tries to ingest provider data from blob.
 3. Falls back to local sample file if blob access fails.
 
+Current indexing behavior:
+- Nested provider-location JSON is flattened to one index document per location.
+- Geolocation is indexed in `GeoLocation` and used for radius pre-filtering.
+
 Important:
 - In production, configure blob permissions correctly so primary ingestion path succeeds.
 - A startup 403 on blob indicates identity/secret/permission mismatch.
@@ -122,7 +126,9 @@ Important:
 After deployment, verify:
 - `/health` returns healthy response.
 - `/api/chat` returns valid JSON for sample query.
-- Location-based queries sort nearest providers first when coordinates are available.
+- Location-based queries are pre-filtered to 50 miles and then sorted nearest first when coordinates are available.
+- When no providers are within 50 miles, response message is:
+- `No provider available near you. Modify the search and search again.`
 
 Sample API test:
 
@@ -138,6 +144,8 @@ Common issues:
 - Validate storage connection string or managed identity RBAC.
 - Search errors:
 - Validate endpoint/key/index name and index schema.
+- Unexpected stale/duplicate search results after schema migration:
+- Rebuild the index once when moving from non-flattened documents to flattened location-level documents.
 - OpenAI extraction errors:
 - Validate endpoint and deployment name.
 - App startup port conflicts (local):

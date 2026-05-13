@@ -38,7 +38,9 @@ flowchart TD
     AzureSearchService.cs"]
     Q --> R
 
-    R --> S["BuildSearchOptions"]
+    R --> S["BuildSearchOptions
+    + geo.distance filter when coords exist
+    + default radius 50 miles"]
     R --> T["BuildSearchQuery - strict"]
     R --> U["SearchClient.SearchAsync"]
     U --> V["IsRelevantConditionMatch"]
@@ -62,13 +64,17 @@ flowchart TD
     AD --> AE["Return List of DoctorSearchResult"]
     AE --> AF["FormatResultsMessage
     AgentOrchestrator.cs"]
-    AF --> AG["Return ChatSearchResponse"]
+    AF --> AK{No results and location anchor?}
+    AK -->|Yes| AL["Return: No provider available near you.
+    Modify the search and search again."]
+    AK -->|No| AG["Return ChatSearchResponse"]
     AG --> AH["HTTP JSON response /api/chat"]
     AH --> AI["UI: addAssistantMessage
     Index.cshtml"]
     AI --> AJ["Doctor cards rendered to user"]
 
     K --> AH
+    AL --> AH
 ```
 
 ## Notes
@@ -76,4 +82,6 @@ flowchart TD
 - Entry point for backend chat processing is `ChatEndpoint` in [src/FindDoctor.Web/Program.cs](src/FindDoctor.Web/Program.cs).
 - Core orchestration is in `ProcessUserQueryAsync` in [src/FindDoctor.Web/Services/AgentOrchestrator.cs](src/FindDoctor.Web/Services/AgentOrchestrator.cs).
 - Core search execution/ranking is in `HybridSearchAsync` in [src/FindDoctor.Web/Services/AzureSearchService.cs](src/FindDoctor.Web/Services/AzureSearchService.cs).
+- Geo pre-filtering is applied before ranking when a location anchor is present, with a default 50-mile radius.
+- The empty-result response for location-anchored searches is an explicit no-provider message.
 - Browser request and rendering are in [src/FindDoctor.Web/Pages/Index.cshtml](src/FindDoctor.Web/Pages/Index.cshtml).
