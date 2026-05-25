@@ -42,15 +42,27 @@ public class SearchIndexCreationService
 
         if (existingIndex != null)
         {
-            if (existingIndex.Fields.Any(f => string.Equals(f.Name, "UHProvider", StringComparison.OrdinalIgnoreCase)))
+            var hasUhProvider = existingIndex.Fields.Any(f => string.Equals(f.Name, "UHProvider", StringComparison.OrdinalIgnoreCase));
+            var hasGeoLocation = existingIndex.Fields.Any(f => string.Equals(f.Name, "GeoLocation", StringComparison.OrdinalIgnoreCase));
+            var hasClinicalPreferenceMap = existingIndex.Fields.Any(f => string.Equals(f.Name, "ClinicalPreferenceMap", StringComparison.OrdinalIgnoreCase));
+
+            if (hasUhProvider && hasGeoLocation && hasClinicalPreferenceMap)
             {
                 _logger.LogInformation("Search index '{IndexName}' already exists", indexName);
                 return;
             }
 
-            existingIndex.Fields.Add(new SimpleField("UHProvider", SearchFieldDataType.String) { IsFilterable = true });
+            if (!hasUhProvider)
+                existingIndex.Fields.Add(new SimpleField("UHProvider", SearchFieldDataType.String) { IsFilterable = true });
+
+            if (!hasGeoLocation)
+                existingIndex.Fields.Add(new SimpleField("GeoLocation", SearchFieldDataType.GeographyPoint) { IsFilterable = true });
+
+            if (!hasClinicalPreferenceMap)
+                existingIndex.Fields.Add(new SearchableField("ClinicalPreferenceMap"));
+
             await _indexClient.CreateOrUpdateIndexAsync(existingIndex);
-            _logger.LogInformation("Search index '{IndexName}' updated with UHProvider field", indexName);
+            _logger.LogInformation("Search index '{IndexName}' updated with newly required fields", indexName);
             return;
         }
 
@@ -94,6 +106,7 @@ public class SearchIndexCreationService
                 new SearchableField("SpecialtiesCombined"),
                 new SearchableField("ClinicalTerms"),
                 new SearchableField("ClinicalAliases"),
+                new SearchableField("ClinicalPreferenceMap"),
 
                 // Provider metadata is modeled as simple fields for exact-match
                 // logic and predictable filtering behavior.
@@ -116,6 +129,7 @@ public class SearchIndexCreationService
                 // Coordinates are numeric primitives required for distance ranking.
                 new SimpleField("Latitude",        SearchFieldDataType.Double)  { IsFilterable = true },
                 new SimpleField("Longitude",       SearchFieldDataType.Double)  { IsFilterable = true },
+                new SimpleField("GeoLocation",     SearchFieldDataType.GeographyPoint) { IsFilterable = true },
 
                 // Languages supports multilingual preference matching. Collection
                 // type preserves each language token independently.

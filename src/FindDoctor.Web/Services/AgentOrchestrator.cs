@@ -98,7 +98,10 @@ public class AgentOrchestrator
             var response = new ChatSearchResponse
             {
                 Results = results,
-                UserQueryResponse = FormatResultsMessage(results, filters),
+                UserQueryResponse = FormatResultsMessage(
+                    results,
+                    filters,
+                    effectiveLatitude.HasValue && effectiveLongitude.HasValue),
                 RequiresClarification = false
             };
             
@@ -485,7 +488,10 @@ Examples:
     /// <summary>
     /// Format search results into a natural, conversational response
     /// </summary>
-    private string FormatResultsMessage(List<DoctorSearchResult> results, SearchFilters filters)
+    private string FormatResultsMessage(
+        List<DoctorSearchResult> results,
+        SearchFilters filters,
+        bool hasLocationAnchor)
     {
         // This formatter creates a concise natural-language summary while preserving
         // the structured result list for the UI. The message highlights top matches
@@ -493,6 +499,11 @@ Examples:
         // relevance before reading all cards.
         if (results.Count == 0)
         {
+            if (hasLocationAnchor)
+            {
+                return "No provider available near you. Modify the search and search again.";
+            }
+
             return $"I couldn't find doctors matching your criteria. Try adjusting your search or location.";
         }
 

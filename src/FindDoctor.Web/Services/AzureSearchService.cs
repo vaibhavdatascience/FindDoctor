@@ -1,6 +1,8 @@
 using Azure;
+using Azure.Core.GeoJson;
 using Azure.Search.Documents;
 using Azure.Search.Documents.Models;
+using System.Globalization;
 using System.Text.RegularExpressions;
 using FindDoctor.Web.Models;
 
@@ -125,19 +127,24 @@ public class AzureSearchService
                     continue;
                 }
 
+                var matchedPreferenceLevel = GetMatchedClinicalPreferenceLevel(filters, doc.Document);
+                var preferenceBoost = CalculateClinicalPreferenceBoost(matchedPreferenceLevel);
+                var baseRankingScore = CalculateRankingScore(
+                    doc.Score ?? 0,
+                    userLat, userLon,
+                    doc.Document.Latitude,
+                    doc.Document.Longitude);
+
                 var doctorResult = new DoctorSearchResult
                 {
                     Doctor = MapToDoctorModel(doc.Document),
                     RelevanceScore = doc.Score ?? 0,
+                    ClinicalPreferenceLevel = matchedPreferenceLevel,
                     DistanceMiles = CalculateDistance(
                         userLat, userLon,
                         doc.Document.Latitude,
                         doc.Document.Longitude),
-                    RankingScore = CalculateRankingScore(
-                        doc.Score ?? 0,
-                        userLat, userLon,
-                        doc.Document.Latitude,
-                        doc.Document.Longitude)
+                    RankingScore = baseRankingScore + preferenceBoost
                 };
                 
                 results.Add(doctorResult);
@@ -160,19 +167,24 @@ public class AzureSearchService
                         continue;
                     }
 
+                    var matchedPreferenceLevel = GetMatchedClinicalPreferenceLevel(filters, doc.Document);
+                    var preferenceBoost = CalculateClinicalPreferenceBoost(matchedPreferenceLevel);
+                    var baseRankingScore = CalculateRankingScore(
+                        doc.Score ?? 0,
+                        userLat, userLon,
+                        doc.Document.Latitude,
+                        doc.Document.Longitude);
+
                     var doctorResult = new DoctorSearchResult
                     {
                         Doctor = MapToDoctorModel(doc.Document),
                         RelevanceScore = doc.Score ?? 0,
+                        ClinicalPreferenceLevel = matchedPreferenceLevel,
                         DistanceMiles = CalculateDistance(
                             userLat, userLon,
                             doc.Document.Latitude,
                             doc.Document.Longitude),
-                        RankingScore = CalculateRankingScore(
-                            doc.Score ?? 0,
-                            userLat, userLon,
-                            doc.Document.Latitude,
-                            doc.Document.Longitude)
+                        RankingScore = baseRankingScore + preferenceBoost
                     };
 
                     results.Add(doctorResult);
@@ -185,12 +197,14 @@ public class AzureSearchService
 
             results = hasLocation
                 ? results
-                    .OrderBy(r => r.DistanceMiles ?? double.MaxValue)
+                    .OrderByDescending(r => r.ClinicalPreferenceLevel)
+                    .ThenBy(r => r.DistanceMiles ?? double.MaxValue)
                     .ThenByDescending(r => r.RankingScore)
                     .Take(5)
                     .ToList()
                 : results
                     .OrderByDescending(r => IsUhProviderYes(r.Doctor.UHProvider))
+                    .ThenByDescending(r => r.ClinicalPreferenceLevel)
                     .ThenByDescending(r => r.RankingScore)
                     .Take(5)
                     .ToList();
@@ -387,6 +401,7 @@ public class AzureSearchService
         options.Select.Add("Specialty");
         options.Select.Add("ClinicalTerms");
         options.Select.Add("ClinicalAliases");
+        options.Select.Add("ClinicalPreferenceMap");
         options.Select.Add("Gender");
         options.Select.Add("Languages");
         options.Select.Add("UHProvider");
@@ -398,6 +413,19 @@ public class AzureSearchService
         options.Select.Add("OffersOnlineScheduling");
         options.Select.Add("Latitude");
         options.Select.Add("Longitude");
+        options.Select.Add("GeoLocation");
+
+        if (userLat.HasValue && userLon.HasValue)
+        {
+            var radiusMiles = filters.RadiusMiles.GetValueOrDefault(50);
+            var radiusKm = radiusMiles * 1.60934;
+            var lon = userLon.Value.ToString(CultureInfo.InvariantCulture);
+            var lat = userLat.Value.ToString(CultureInfo.InvariantCulture);
+            var km = radiusKm.ToString("0.###", CultureInfo.InvariantCulture);
+
+            // Pre-filter candidate set on the server for better precision and performance.
+            options.Filter = $"geo.distance(GeoLocation, geography'POINT({lon} {lat})') le {km}";
+        }
         
         return options;
     }
@@ -454,6 +482,80 @@ public class AzureSearchService
         // Centralized UH provider normalization keeps sorting/filtering consistent
         // across mixed casing values from source datasets.
         return string.Equals(value, "yes", StringComparison.OrdinalIgnoreCase);
+    }
+
+    private static int GetMatchedClinicalPreferenceLevel(SearchFilters filters, DoctorDocument doc)
+    {
+        if (string.IsNullOrWhiteSpace(filters.Condition) || string.IsNullOrWhiteSpace(doc.ClinicalPreferenceMap))
+            return 0;
+
+        var map = ParseClinicalPreferenceMap(doc.ClinicalPreferenceMap);
+        if (map.Count == 0)
+            return 0;
+
+        var condition = filters.Condition.Trim().ToLowerInvariant();
+        var maxPreference = 0;
+
+        foreach (var entry in map)
+        {
+            if (condition.Contains(entry.Key, StringComparison.OrdinalIgnoreCase)
+                || entry.Key.Contains(condition, StringComparison.OrdinalIgnoreCase)
+                || Regex.IsMatch(condition, $@"\b{Regex.Escape(entry.Key)}\b", RegexOptions.IgnoreCase))
+            {
+                maxPreference = Math.Max(maxPreference, entry.Value);
+            }
+        }
+
+        if (maxPreference > 0)
+            return maxPreference;
+
+        var tokens = condition
+            .Split(' ', StringSplitOptions.RemoveEmptyEntries)
+            .Where(t => t.Length > 2)
+            .Distinct(StringComparer.OrdinalIgnoreCase);
+
+        foreach (var token in tokens)
+        {
+            if (map.TryGetValue(token, out var preference))
+                maxPreference = Math.Max(maxPreference, preference);
+        }
+
+        return maxPreference;
+    }
+
+    private static Dictionary<string, int> ParseClinicalPreferenceMap(string serializedMap)
+    {
+        var result = new Dictionary<string, int>(StringComparer.OrdinalIgnoreCase);
+
+        var entries = serializedMap.Split('|', StringSplitOptions.RemoveEmptyEntries);
+        foreach (var entry in entries)
+        {
+            var separatorIndex = entry.LastIndexOf(':');
+            if (separatorIndex <= 0 || separatorIndex == entry.Length - 1)
+                continue;
+
+            var key = entry[..separatorIndex].Trim();
+            var value = entry[(separatorIndex + 1)..].Trim();
+
+            if (string.IsNullOrWhiteSpace(key))
+                continue;
+
+            if (!int.TryParse(value, out var parsed))
+                parsed = 0;
+
+            result[key] = Math.Max(result.GetValueOrDefault(key), parsed);
+        }
+
+        return result;
+    }
+
+    private static double CalculateClinicalPreferenceBoost(int preferenceLevel)
+    {
+        if (preferenceLevel <= 0)
+            return 0;
+
+        // Keep preference impactful but bounded so existing relevance/distance logic still applies.
+        return Math.Min(preferenceLevel, 10) / 10.0;
     }
 
     /// <summary>
@@ -561,6 +663,7 @@ public class DoctorDocument
     public string SpecialtiesCombined { get; set; } = string.Empty;
     public string ClinicalTerms { get; set; } = string.Empty;
     public string ClinicalAliases { get; set; } = string.Empty;
+    public string ClinicalPreferenceMap { get; set; } = string.Empty;
     public string ProviderType { get; set; } = string.Empty;
     public string UHProvider { get; set; } = "No";
     public string Gender { get; set; } = string.Empty;
@@ -573,4 +676,5 @@ public class DoctorDocument
     public bool OffersOnlineScheduling { get; set; }
     public double? Latitude { get; set; }
     public double? Longitude { get; set; }
+    public GeoPoint? GeoLocation { get; set; }
 }

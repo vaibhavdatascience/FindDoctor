@@ -181,19 +181,29 @@ Radius behavior:
 
 If coordinates are available:
 - Search results are already constrained to providers within 50 miles.
-- Primary sort: distance ascending.
-- Secondary sort: ranking score descending.
+- Primary sort: matched clinical-term preference level descending.
+- Secondary sort: distance ascending.
+- Tertiary sort: ranking score descending.
 - Result size: top 5.
 
 If coordinates are unavailable:
 - Primary sort: UH provider preference.
-- Secondary sort: ranking score descending.
+- Secondary sort: matched clinical-term preference level descending.
+- Tertiary sort: ranking score descending.
 - Result size: top 5.
 
 Ranking score:
 - normalizedRelevance = min(rawScore / 4.0, 1.0)
 - distanceScore = max(0, 1 - distanceMiles / 50)
-- combinedRanking = 0.7 * normalizedRelevance + 0.3 * distanceScore
+- baseCombinedRanking = 0.7 * normalizedRelevance + 0.3 * distanceScore
+- matchedClinicalPreferenceLevel is derived from `ClinicalPreferenceMap` for the matched condition terms/aliases.
+- preferenceBoost = min(matchedClinicalPreferenceLevel, 10) / 10.0
+- combinedRanking = baseCombinedRanking + preferenceBoost
+
+Clinical preference mapping behavior:
+- Ingestion accepts both legacy `ClinicalTerms` string arrays and object-based terms with aliases and `PreferenceLevel`.
+- Each provider document stores a normalized `ClinicalPreferenceMap` containing term/alias to highest preference level.
+- Query-time matching computes the highest matching preference level and uses it in sorting and score boost.
 
 ## 7. Index schema design notes
 

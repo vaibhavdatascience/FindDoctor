@@ -47,6 +47,9 @@ flowchart TD
     V --> W["MapToDoctorModel"]
     V --> X["CalculateDistance - Haversine"]
     V --> Y["CalculateRankingScore - 70/30 blend"]
+    V --> Y1["GetMatchedClinicalPreferenceLevel"]
+    Y1 --> Y2["CalculateClinicalPreferenceBoost"]
+    Y2 --> Y3["Final RankingScore = base + boost"]
 
     R --> Z{No results?}
     Z -->|Yes| AA["BuildSearchQuery - tolerant"]
@@ -55,10 +58,11 @@ flowchart TD
     Z -->|No| AC["Skip tolerant retry"]
 
     W --> AD["Sort + Top 5
-    with coords: distance asc
-    without coords: UH first then ranking desc"]
+    with coords: clinical preference desc, distance asc, ranking desc
+    without coords: UH first, clinical preference desc, ranking desc"]
     X --> AD
     Y --> AD
+    Y3 --> AD
     AC --> AD
 
     AD --> AE["Return List of DoctorSearchResult"]
@@ -83,5 +87,6 @@ flowchart TD
 - Core orchestration is in `ProcessUserQueryAsync` in [src/FindDoctor.Web/Services/AgentOrchestrator.cs](src/FindDoctor.Web/Services/AgentOrchestrator.cs).
 - Core search execution/ranking is in `HybridSearchAsync` in [src/FindDoctor.Web/Services/AzureSearchService.cs](src/FindDoctor.Web/Services/AzureSearchService.cs).
 - Geo pre-filtering is applied before ranking when a location anchor is present, with a default 50-mile radius.
+- Clinical-term preference level is computed from `ClinicalPreferenceMap` and applied both as a sort key and ranking boost.
 - The empty-result response for location-anchored searches is an explicit no-provider message.
 - Browser request and rendering are in [src/FindDoctor.Web/Pages/Index.cshtml](src/FindDoctor.Web/Pages/Index.cshtml).
